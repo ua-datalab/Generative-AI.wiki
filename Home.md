@@ -30,7 +30,7 @@ Here you will find a collection for learning resources on Large Language Models 
 * [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
 * [HuggingFace Arxiv Daily Papers](https://huggingface.co/papers). A Khalik.
 * [HuggingFace Models](https://huggingface.co/models). 
-* [Ollama. Running LLMs locally](https://ollama.com/)
+* [Ollama. Running LLMs locally](https://ollama.com/). [Downloadable models](https://ollama.com/library).
 * [Papers with Code State of the Art](https://paperswithcode.com/sota) 
 * [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
 * [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
