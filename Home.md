@@ -34,7 +34,7 @@ Here you will find a collection for learning resources on Large Language Models 
 * [Papers with Code State of the Art](https://paperswithcode.com/sota) 
 * [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
 * [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
-* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide).
+* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide). (Based on [Arxiv paper: Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond](https://arxiv.org/abs/2304.13712v2))
 
 
 ***
