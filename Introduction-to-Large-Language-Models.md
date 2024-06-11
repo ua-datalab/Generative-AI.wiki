@@ -213,7 +213,7 @@ Things we need to keep in mind about LLMs:
 
 * [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
 * [Catching up on the weird world of LLMs](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/). Simon Willison. Aug 3, 2023. 
-* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard). LMSYS. 
+* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://chat.lmsys.org/?leaderboard). LMSYS. 
 * [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
 * [HuggingFace Arxiv Daily Papers](https://huggingface.co/papers). A Khalik.
 * [HuggingFace Models](https://huggingface.co/models). 
