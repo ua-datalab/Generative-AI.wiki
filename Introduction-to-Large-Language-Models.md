@@ -211,17 +211,21 @@ Things we need to keep in mind about LLMs:
 
 ## References
 
-* [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy B. Lee, Sean Trott. Understanding AI. July 17th, 2023. 
 * [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
-* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide).
-* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard) 
-* [What we know about LLMs (Primer)](https://willthompson.name/what-we-know-about-llms-primer). Will Thompson. July 23rd, 2023. 
-* [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
 * [Catching up on the weird world of LLMs](https://simonwillison.net/2023/Aug/3/weird-world-of-llms/). Simon Willison. Aug 3, 2023. 
+* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://huggingface.co/spaces/lmsys/chatbot-arena-leaderboard). LMSYS. 
 * [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
-* [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
+* [HuggingFace Arxiv Daily Papers](https://huggingface.co/papers). A Khalik.
+* [HuggingFace Models](https://huggingface.co/models). 
+* [Large language models, explained with a minimum of math and jargon](https://www.understandingai.org/p/large-language-models-explained-with). Timothy B. Lee, Sean Trott. Understanding AI. July 17th, 2023.
 * [Llama 2: Open Foundation and Fine-Tuned Chat Models](https://arxiv.org/abs/2307.09288). Hugo Touvron _et al_. Jul 19, 2023. 
+* [Ollama. Running LLMs locally](https://ollama.com/)
 * [Patterns for Building LLM-based Systems & Products](https://eugeneyan.com/writing/llm-patterns/). Eugene Yan. Jul, 2023. 
+* [Papers with Code State of the Art](https://paperswithcode.com/sota) 
+* [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
+* [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
+* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide).
+* [What we know about LLMs (Primer)](https://willthompson.name/what-we-know-about-llms-primer). Will Thompson. July 23rd, 2023. 
 
 
 *** 
