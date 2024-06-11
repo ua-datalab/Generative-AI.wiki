@@ -9,9 +9,9 @@ Here you will find a collection for learning resources on Large Language Models 
 
 ## General 
 
-* [Introduction to LLMs](https://github.com/clizarraga-UAD7/DeepLearning/wiki/Introduction-to-LLMs)
-* [AI Tools Landscape](https://github.com/ua-data7/LearningResources/wiki/AI-Tools-Landscape)
-* [Prompt Engineering Basics](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Prompt-Engineering-Basics)
+* [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
+* [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
+* [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 
 ***
 
