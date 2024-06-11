@@ -20,6 +20,23 @@ Here you will find a collection for learning resources on Large Language Models 
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of ChatGPT or other LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 
+
+***
+
+## General References
+
+* [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
+* [Chatbot Arena Leaderboard: LLMs ratings & performance](https://chat.lmsys.org/?leaderboard). LMSYS. 
+* [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
+* [HuggingFace Arxiv Daily Papers](https://huggingface.co/papers). A Khalik.
+* [HuggingFace Models](https://huggingface.co/models). 
+* [Ollama. Running LLMs locally](https://ollama.com/)
+* [Papers with Code State of the Art](https://paperswithcode.com/sota) 
+* [Sparks of Artificial General Intelligence: Early experiments with GPT-4](https://arxiv.org/abs/2303.12712). Sebastien Bubeck. Apr 13, 2023. 
+* [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
+* [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide).
+
+
 ***
 
 Created: 06/10/2024
