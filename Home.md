@@ -1,6 +1,8 @@
 ## Welcome to the LLM-Models wiki!
 
+<img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1024>
 
+(Image credit: [Steve Johnson](https://unsplash.com/@steve_j), Unsplash.com)
 
 ***
 Here you will find a collection for learning resources on Large Language Models and Applications.
