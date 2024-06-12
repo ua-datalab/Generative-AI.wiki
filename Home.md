@@ -3,6 +3,14 @@
 <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1024>
 
 (Image credit: [Steve Johnson](https://unsplash.com/@steve_j), Unsplash.com)
+***
+
+[Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are a category of foundation [language models](https://en.wikipedia.org/wiki/Language_model) trained on immense amounts of data making them capable of understanding and generating [natural language](https://en.wikipedia.org/wiki/Natural_language_processing) and other types of content to perform a wide range of tasks.
+
+LLMs can be used for a variety of tasks, including: [Generating](https://en.wikipedia.org/wiki/Natural_language_generation)and [translating](https://en.wikipedia.org/wiki/Machine_translation) text, [recognizing speech](https://en.wikipedia.org/wiki/Speech_recognition), performing [natural language processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) tasks, creating [chatbots](https://en.wikipedia.org/wiki/Chatbot), summarizing text, and answering questions.
+
+LLMs are typically based on [deep learning](https://en.wikipedia.org/wiki/Deep_learning) architectures, such as the [Transformer model](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) developed by Google in 2017. The efficacy of an LLM depends largely on its training process, which includes pre-training the model on massive amounts of text data, such as books, articles, or web pages. 
+
 
 ***
 Here you will find a collection for learning resources on Large Language Models and Applications.
@@ -39,13 +47,12 @@ Here you will find a collection for learning resources on Large Language Models 
 
 ***
 
-Created: 06/10/2024
+Created: 06/10/2024 (C. Lizárraga)
 
-Updated: 06/10/2024
+Updated: 06/10/2024 (C. Lizárraga)
 
-Carlos Lizárraga, [Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+[Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
-
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
