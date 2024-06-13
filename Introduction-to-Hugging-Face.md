@@ -14,6 +14,64 @@
 
 Transformers represent an evolution of the encoder-decoder architecture. Originally, they were developed for neural machine translation. Their applications range widely, encompassing tasks such as text and speech translation, DNA and protein understanding, drug discovery, and medical research.
 
+### Running your first Jupyter Notebook using Hugging Face Transformers Libraries.
+
+1. Open a Jupyter Notebook, and install the required libraries
+
+```
+!pip install -q torch
+!pip install transformers
+
+```
+2. Next, import the `AutoTokenizer` and `AutoModelForCausalLM` classes from transformers
+
+```
+from transformers import AutoTokenizer, AutoModelForCausalLM
+
+```
+Think of Classes as code recipes for creating Objects. With these Classes we will create two Object: a `,odel` and a `tokenizer` Object.
+
+3. Now, we define the model we want to use defining the variable. For example, we can use Microsoft's Phi-2 model, 
+
+```
+model_id = "microsoft/phi-2"
+```
+
+4. With this in mind, we create a model object and load the model:
+
+```
+model = AutoModelForCausalLM.from_pretrained(model_id)
+```
+
+where the method `.from_pretrained` from the Class `AutoModelForCausalLM` creates the object `model`.   
+
+5. Created a tokenizer object and load the tokenizer by writing the instruction:
+
+```
+tokenizer = AutoTokenizer.from_pretrained(model_id, add_eos_token=True, padding_side='left')
+
+```
+A tokenizer is a tool that splits sentences into smaller pieces of text (tokens) and assigns each token a numeric value called an input id. Models only understand numbers, and each model has it's own tokenizer vocabulary.
+
+6. Create the inputs for the model to process.
+
+```
+input_text = "Who are you?"
+input_ids = tokenizer(input_text, return_tensors="pt")
+
+```
+7. Run generation and decode the output
+
+```
+outputs = model.generate(input_ids["input_ids"], max_new_tokens=100)
+decoded_outputs = tokenizer.decode(outputs[0])
+print(decoded_outputs)
+
+```
+
+***
+
+
 ***
 
 Created: 06/11/2024 (C. Lizárraga); Last update: 06/11/2024 (C. Lizárraga)
