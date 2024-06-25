@@ -31,6 +31,7 @@ Here you will find a collection for learning resources on Large Language Models 
 * [Getting started with LibreChat]()
 * [Getting started with Phi 1.5]()
 * [Getting started with Gemini API]()
+* [Gradio]()
 * [LangChain]()
 * [Fine-Tuning LLMs]()
 * [RAG]()
