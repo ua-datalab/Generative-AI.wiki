@@ -17,17 +17,30 @@ Here you will find a collection for learning resources on Large Language Models 
 
 ## General 
 
-* [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
+
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
+* [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
 * [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 
 ***
 
-## More specific
+## Topics
 
+* [Introduction to Hugging Face](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Hugging-Face) 
+* [Getting started with Ollama]()
+* [Getting started with LibreChat]()
+* [Getting started with Phi 1.5]()
+* [Getting started with Gemini API]()
+* [LangChain]()
+* [Fine-Tuning LLMs]()
+* [RAG]()
+* [Build a LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main)
+
+
+<!--
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
 * [Use of ChatGPT or other LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
-
+-->
 
 ***
 
