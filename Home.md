@@ -46,8 +46,7 @@ Models like [Google's T5](https://huggingface.co/google-t5) combine [Google BERT
 
 LLMs can be used for a variety of tasks, including: [Generating](https://en.wikipedia.org/wiki/Natural_language_generation)and [translating](https://en.wikipedia.org/wiki/Machine_translation) text, [recognizing speech](https://en.wikipedia.org/wiki/Speech_recognition), performing [natural language processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) tasks, creating [chatbots](https://en.wikipedia.org/wiki/Chatbot), summarizing text, and answering questions.
 
-LLMs are typically based on [deep learning](https://en.wikipedia.org/wiki/Deep_learning) architectures, such as the [Transformer model](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) developed by Google in 2017. The efficacy of an LLM depends largely on its training process, which includes pre-training the model on massive amounts of text data, such as books, articles, or web pages. 
-
+The efficacy of an LLM depends largely on its training process, which includes pre-training the model on massive amounts of text data, such as books, articles, or web pages. 
 
 ***
 Here you will find a collection for learning resources on Generative AI, Large Language Models and Applications.
