@@ -1,9 +1,46 @@
-## Welcome to the LLM-Models wiki!
+## Welcome to the Generative AI wiki!
 
 <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1632&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=1024>
 
 (Image credit: [Steve Johnson](https://unsplash.com/@steve_j), Unsplash.com)
 ***
+
+## What is Generative AI?
+
+[Generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) models use [deep learning](https://en.wikipedia.org/wiki/Deep_learning) to create new data that's similar to the original. They learn from basic things like text or artwork. [Variational autoencoders](https://en.wikipedia.org/wiki/Variational_autoencoder) were some of the first models to use this ability for images and voice.
+
+[Generative models](https://en.wikipedia.org/wiki/Generative_model) have long been used in [statistics](https://en.wikipedia.org/wiki/Statistical_classification) for numerical data analysis. With the advent of [deep learning](https://en.wikipedia.org/wiki/Deep_learning), these models have been extended to handle complex data types such as images and speech. [Variational autoencoders (VAEs)](https://en.wikipedia.org/wiki/Variational_autoencoder), introduced in 2013, were among the first to achieve this transition. VAEs marked their significance as the first deep learning models to generate realistic images and speech.
+
+### Autoencoders
+
+[Autoencoders](https://en.wikipedia.org/wiki/Autoencoder) function by *encoding* unlabeled data into a simpler format, and then *decoding* it back to its initial form. Regular autoencoders have been used for diverse tasks, such as fixing blurred or damaged images. *Variational* autoencoders improved this by being able to create variations of the original data, not just recreating it.
+
+This skill to create new data sparked a fast-paced series of new technologies, like [generative adversarial networks (GANs)](https://en.wikipedia.org/wiki/Generative_adversarial_network) and [diffusion models](https://en.wikipedia.org/wiki/Diffusion_model). These are able to make even more lifelike — but still fake — images. So, VAEs prepared the way for the generative AI we see today.
+
+Blocks of **encoders** and **decoders** form the basis of these structures, an architecture that also supports today's large language models. Encoders compress a dataset into a dense representation, grouping similar data points closer together in an abstract space. Decoders sample from this space to generate new content while maintaining the most significant features of the dataset.
+
+### Transformers
+
+[Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)), introduced by Google in 2017 in  a landmark paper
+ [“Attention Is All You Need”](https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf), combined the [encoder-decoder architecture](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)#Encoder-decoder_architecture) with a text-processing mechanism called [attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)) to change how language models were trained. An [encoder](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)#Encoder) converts raw unannotated text into representations known as embeddings; the [decoder](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)#Decoder) takes these embeddings together with previous outputs of the model, and successively predicts each word in a sentence.
+
+Through fill-in-the-blank guessing games, the encoder learns how words and sentences relate to each other, building up a powerful representation of language without anyone having to label parts of speech and other grammatical features. [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)), in fact, can be pre-trained at the outset without a particular task in mind. Once these powerful representations are learned, the models can later be specialized — with much less data — to perform a given task.
+
+Transformers revolutionized language processing by handling entire sentences at once, learning word positions and contexts. This allowed faster training and better inference than previous methods like [RNNs](https://en.wikipedia.org/wiki/Recurrent_neural_network) and [LSTMs](https://en.wikipedia.org/wiki/Long_short-term_memory). They eliminated the need for task-specific training, making it possible to pre-train models on large text volumes and fine-tune them for various tasks. Known as [foundation models](https://en.wikipedia.org/wiki/Foundation_model), they can learn from vast unlabeled data, generalizing well to diverse tasks.
+
+Transformers are utilized for [classification](https://en.wikipedia.org/wiki/Statistical_classification), [entity extraction](https://en.wikipedia.org/wiki/Text_mining), [machine translation](https://en.wikipedia.org/wiki/Machine_translation), [automatic summarization](https://en.wikipedia.org/wiki/Automatic_summarization), and [question answering](https://en.wikipedia.org/wiki/Question_answering). They've recently impressed with their ability to generate dialogue and essays. They can be categorized as encoder-only, decoder-only, or encoder-decoder models.
+
+Encoder-only models like [BERT](https://en.wikipedia.org/wiki/BERT_(language_model)) are used in search engines and customer-service bots, including IBM’s Watson Assistant. They're ideal for tasks such as classifying feedback and extracting information from extensive documents. 
+
+Decoder-only models like [GPT](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer) predict the next word without an encoded representation. [OpenAI](https://en.wikipedia.org/wiki/OpenAI) released [GPT-4](https://en.wikipedia.org/wiki/GPT-4), a 1.76 trillion parameter model, in March 2023. Since then, other large models, such as [Google's Gemma](https://huggingface.co/google), [Meta Llama](https://huggingface.co/meta-llama), [Microsoft Phi-3](https://huggingface.co/microsoft), [Mistral AI](https://huggingface.co/mistralai) and [BigScience BLOOM](https://huggingface.co/bigscience/bloom), have emerged.
+
+You can check the [Open LLM Leaderborad](https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard) at the Hugging Face website to see models performance. 
+
+Models like [Google's T5](https://huggingface.co/google-t5) combine [Google BERT](https://huggingface.co/google-bert) and [OpenAI GPT](https://huggingface.co/openai-community) features. They can perform generative tasks like decoder-only models but are faster and cheaper due to their compact size.
+
+***
+
+### Large Language Models
 
 [Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are a category of foundation [language models](https://en.wikipedia.org/wiki/Language_model) trained on immense amounts of data making them capable of understanding and generating [natural language](https://en.wikipedia.org/wiki/Natural_language_processing) and other types of content to perform a wide range of tasks.
 
@@ -13,7 +50,7 @@ LLMs are typically based on [deep learning](https://en.wikipedia.org/wiki/Deep_l
 
 
 ***
-Here you will find a collection for learning resources on Large Language Models and Applications.
+Here you will find a collection for learning resources on Generative AI, Large Language Models and Applications.
 
 ## General 
 
@@ -63,7 +100,7 @@ Here you will find a collection for learning resources on Large Language Models 
 
 Created: 06/10/2024 (C. Lizárraga)
 
-Updated: 06/10/2024 (C. Lizárraga)
+Updated: 06/30/2024 (C. Lizárraga)
 
 [Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
