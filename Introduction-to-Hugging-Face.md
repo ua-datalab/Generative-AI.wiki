@@ -41,7 +41,7 @@ Audio classification labels audio data into predefined classes, such as:
 
 ***
 
-#### 1. Computer vision
+#### 2. Computer vision
 
 One of the earliest successes in computer vision was the recognition of zip code numbers using a [convolutional neural network (CNN)](https://en.wikipedia.org/wiki/Convolutional_neural_network). This was possible because images, composed of pixels with numerical values, can be represented as a matrix, with each combination of pixel values describing the image's colors.
 
@@ -67,7 +67,7 @@ Depth estimation, a crucial computer vision task, predicts the distance of each 
 
 ***
 
-#### 1. Natural language processing
+#### 3. Natural language processing
 
 [Natural Language Processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) tasks involve converting text into a model-recognizable format through [tokenization](https://en.wikipedia.org/wiki/Lexical_analysis), which involves dividing text into separate words or subwords and converting these into numbers. This process allows a sequence of text to be represented as a sequence of numbers, enabling models to solve various NLP tasks.
 
@@ -97,11 +97,11 @@ Language modeling, a task that predicts words in a text sequence, is a popular N
 
 ***
 
-#### 1. Multimodal
+#### 4. Multimodal
 
 Multimodal tasks involve processing multiple data types, such as text, images, audio, and video. An example is image captioning, where a model describes an image or its properties. Internally, these models convert all data types into meaningful embeddings, learning relationships between different types of embeddings, such as image and text.
 
-**Document question answering
+**Document question answering**
 
 Document question answering is a task that answers questions from an image of a document, extracting key information from structured documents, such as the total amount and change due from a receipt.
 
@@ -174,15 +174,17 @@ Models only understand numbers, so when we provided our `input_ids` as vectors i
 
 **See Jupyter Notebook Example: [Introduction to Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Intro2HF_Transformers.ipynb)**
 
+
 ***
 
 ## References
 
+* [Transformers](https://huggingface.co/docs/transformers/index)
 * [What Transformers can do](https://huggingface.co/docs/transformers/en/task_summary). Hugging Face Docs.
 
 ***
 
-Created: 06/11/2024 (C. Lizárraga); Last update: 06/11/2024 (C. Lizárraga)
+Created: 06/11/2024 (C. Lizárraga); Last update: 06/30/2024 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
