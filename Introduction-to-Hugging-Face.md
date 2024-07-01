@@ -14,6 +14,101 @@
 
 Transformers represent an evolution of the encoder-decoder architecture. Originally, they were developed for neural machine translation. Their applications range widely, encompassing tasks such as text and speech translation, DNA and protein understanding, drug discovery, and medical research.
 
+### What Transformers can do
+
+Transformers is a library of pretrained state-of-the-art models for [natural language processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing), [computer vision](https://en.wikipedia.org/wiki/Computer_vision), and [audio](https://en.wikipedia.org/wiki/Audio_signal_processing) and [speech processing](https://en.wikipedia.org/wiki/Speech_processing) tasks. Not only does the library contain Transformer models, but it also has non-Transformer models like modern [convolutional networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) for computer vision tasks.
+
+***
+
+#### 1. Audio
+
+
+[Audio](https://en.wikipedia.org/wiki/Audio_signal_processing) and [speech processing](https://en.wikipedia.org/wiki/Speech_processing) tasks involve sampling [raw audio signals](https://en.wikipedia.org/wiki/Raw_audio_format) at regular intervals, with a higher [sampling rate](https://en.wikipedia.org/wiki/Sampling_(signal_processing)) resulting in a more accurate representation of the original audio source. While previous methods involved preprocessing the audio to extract features, it's now more common to feed the raw audio waveform directly to a feature encoder, simplifying preprocessing and allowing the model to learn essential features.
+
+**Audio classification**
+
+Audio classification labels audio data into predefined classes, such as:
+
+- acoustic scene classification: assigning scene labels like "office", "beach", "stadium"
+- acoustic event detection: identifying sound events like "car horn", "whale calling", "glass breaking"
+- tagging: labeling audio with multiple sounds such as birdsongs, speaker identification in meetings
+- music classification: categorizing music by genre ("metal", "hip-hop", "country")
+
+**Automatic speech recognition**
+
+[Automatic speech recognition (ASR)](https://en.wikipedia.org/wiki/Speech_recognition) transcribes speech into text and is commonly used in smart technology. Transformer architectures have improved ASR performance, particularly in low-resource languages. By pretraining on large amounts of speech data, these models can produce high-quality results with significantly less labeled data.
+
+
+***
+
+#### 1. Computer vision
+
+One of the earliest successes in computer vision was the recognition of zip code numbers using a [convolutional neural network (CNN)](https://en.wikipedia.org/wiki/Convolutional_neural_network). This was possible because images, composed of pixels with numerical values, can be represented as a matrix, with each combination of pixel values describing the image's colors.
+
+Computer vision tasks can be solved either by using [convolutions](https://en.wikipedia.org/wiki/Convolution) to learn hierarchical features of an image from low-level to high-level abstracts, or by splitting an image into patches and using a Transformer to understand the relationship between each patch, similar to gradually bringing a blurry image into focus.
+
+**Image classification**
+
+Image classification, which labels an entire image from a predefined set of classes, has numerous practical applications. These include healthcare for disease detection or patient monitoring, environmental uses like monitoring deforestation or detecting wildfires, agricultural purposes like monitoring plant health or land use, and ecological applications such as tracking wildlife populations or endangered species.
+
+**Object detection**
+
+[Object detection](https://en.wikipedia.org/wiki/Object_detection) identifies multiple objects and their positions in an image, with applications in self-driving vehicles, remote sensing, and defect detection for tasks like identifying traffic objects, disaster monitoring, urban planning, and detecting structural damage or manufacturing defects.
+
+**Image segmentation**
+
+[Image segmentation](https://en.wikipedia.org/wiki/Image_segmentation) is a pixel-level task that assigns each pixel in an image to a class. It's more granular than object detection. Types of image segmentation include instance segmentation, which labels each distinct instance of an object, and panoptic segmentation, which combines semantic and instance segmentation.
+
+Image segmentation tasks are crucial in self-driving vehicles for navigation, medical imaging for identifying abnormalities, and e-commerce for virtual try-ons and augmented reality experiences.
+
+**Depth estimation**
+
+Depth estimation, a crucial computer vision task, predicts the distance of each pixel in an image from the camera. It's vital for scene understanding, reconstruction, and applications like self-driving cars and 3D representation construction. The two approaches to depth estimation are stereo, which compares two images from slightly different angles, and monocular, which estimates depths from a single image.
+
+***
+
+#### 1. Natural language processing
+
+[Natural Language Processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) tasks involve converting text into a model-recognizable format through [tokenization](https://en.wikipedia.org/wiki/Lexical_analysis), which involves dividing text into separate words or subwords and converting these into numbers. This process allows a sequence of text to be represented as a sequence of numbers, enabling models to solve various NLP tasks.
+
+**Text classification**
+
+Text classification labels a sequence of text from a predefined set of classes and has practical applications such as [sentiment analysis](https://en.wikipedia.org/wiki/Sentiment_analysis) and content classification. Sentiment analysis labels text according to polarity, aiding decision-making in politics, finance, and marketing. [Content classification](https://en.wikipedia.org/wiki/Document_classification) labels text according to topic, helping organize and filter information in news and social media feeds.
+
+**Token classification**
+
+In Natural Language Processing (NLP), text is preprocessed into tokens, which are then classified into predefined classes. Two common types of token classification are [named entity recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition), which labels tokens according to categories like organization or person, and [part-of-speech tagging (POS)](https://en.wikipedia.org/wiki/Part-of-speech_tagging), which labels tokens according to grammatical categories like noun or verb.
+
+**Question answering**
+
+Question answering is a token-level task that provides answers to queries, often used in virtual assistants, customer support, and search engines. There are two types: extractive, where the answer is a span of text extracted from the provided context, and abstractive, where the answer is generated from the context.
+
+**Summarization**
+
+Summarization reduces longer texts into shorter versions, preserving the main points. It's a sequence-to-sequence task applicable to various long-form documents like legislative bills and scientific papers. There are two types: extractive summarization, which pulls key sentences from the original text, and abstractive summarization, which generates a summary that may include new words not found in the original document.
+
+**Translation**
+
+Translation, a sequence-to-sequence task, is crucial for cross-cultural communication, content accessibility, and language learning. While early translation models were primarily monolingual, recent trends show a growing interest in multilingual models capable of translating between multiple language pairs.
+
+**Language modeling**
+
+Language modeling, a task that predicts words in a text sequence, is a popular NLP task due to its versatility in [fine tuning](https://en.wikipedia.org/wiki/Fine-tuning_(deep_learning)) for various downstream tasks. [Large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are of particular interest for their [zero-](https://en.wikipedia.org/wiki/Zero-shot_learning) or [few-shot learning](https://en.wikipedia.org/wiki/Prompt_engineering) capabilities, allowing them to solve tasks they weren't explicitly trained for. While they can generate fluent and convincing text, caution is advised as the generated text may not always be accurate.
+
+***
+
+#### 1. Multimodal
+
+Multimodal tasks involve processing multiple data types, such as text, images, audio, and video. An example is image captioning, where a model describes an image or its properties. Internally, these models convert all data types into meaningful embeddings, learning relationships between different types of embeddings, such as image and text.
+
+**Document question answering
+
+Document question answering is a task that answers questions from an image of a document, extracting key information from structured documents, such as the total amount and change due from a receipt.
+
+
+
+***
+
 ### Running your first Jupyter Notebook using Hugging Face Transformers Libraries.
 
 1. Open a Jupyter Notebook, and install the required libraries
@@ -71,10 +166,19 @@ print(decoded_outputs)
 
 Models only understand numbers, so when we provided our `input_ids` as vectors it returned an output in the same format. To return those outputs to text we need to reverse the initial encoding we did using the tokenizer.
 
+### Running Transformers for doing a Sentiment Analysis
+
+
 
 ***
 
-**See Jupyter Notebook Example: [Introduction to Hugging Face](https://data.cyverse.org/dav-anon/iplant/home/clizarraga/Notebooks/Intro2HF_Transformers.ipynb)**
+**See Jupyter Notebook Example: [Introduction to Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Intro2HF_Transformers.ipynb)**
+
+***
+
+## References
+
+* [What Transformers can do](https://huggingface.co/docs/transformers/en/task_summary). Hugging Face Docs.
 
 ***
 
