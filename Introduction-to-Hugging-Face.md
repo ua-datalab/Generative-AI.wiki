@@ -179,7 +179,7 @@ Models only understand numbers, so when we provided our `input_ids` as vectors i
 
 ## References
 
-* [Transformers](https://huggingface.co/docs/transformers/index)
+* [Transformers](https://huggingface.co/docs/transformers/index). Hugging Face Docs.
 * [What Transformers can do](https://huggingface.co/docs/transformers/en/task_summary). Hugging Face Docs.
 
 ***
