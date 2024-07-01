@@ -20,7 +20,7 @@ Transformers represent an evolution of the encoder-decoder architecture. Origina
 
 ```
 !pip install -q torch
-!pip install transformers
+!pip install -q transformers
 
 ```
 2. Next, import the `AutoTokenizer` and `AutoModelForCausalLM` classes from transformers
@@ -29,7 +29,7 @@ Transformers represent an evolution of the encoder-decoder architecture. Origina
 from transformers import AutoTokenizer, AutoModelForCausalLM
 
 ```
-Think of Classes as code recipes for creating Objects. With these Classes we will create two Object: a `,odel` and a `tokenizer` Object.
+Think of Classes as code recipes for creating Objects. With these Classes we will create two Object: a `model` and a `tokenizer` Object.
 
 3. Now, we define the model we want to use defining the variable. For example, we can use Microsoft's Phi-2 model, 
 
@@ -69,8 +69,12 @@ print(decoded_outputs)
 
 ```
 
+Models only understand numbers, so when we provided our `input_ids` as vectors it returned an output in the same format. To return those outputs to text we need to reverse the initial encoding we did using the tokenizer.
+
+
 ***
 
+**See Jupyter Notebook Example: [Introduction to Hugging Face](https://data.cyverse.org/dav-anon/iplant/home/clizarraga/Notebooks/Intro2HF_Transformers.ipynb)**
 
 ***
 
