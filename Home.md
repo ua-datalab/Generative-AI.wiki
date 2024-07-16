@@ -62,16 +62,16 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 ## Topics
 
-* [Introduction to Hugging Face](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Hugging-Face) 
-* [Getting started with Ollama]()
-* [Getting started with LibreChat]()
-* [Getting started with Phi 1.5]()
-* [Getting started with Gemini API]()
-* [Gradio]()
-* [LangChain]()
-* [Fine-Tuning LLMs]()
-* [RAG]()
-* [Build a LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main)
+* Sep 5: [Introduction to Hugging Face](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Hugging-Face) 
+* Sep 12: [Getting started with Ollama]()
+* Sep 19: [Getting started with LibreChat]()
+* Sep 26: [Getting started with Phi 1.5]()
+* Oct 3: [Getting started with Gemini API]()
+* Oct 10: [Gradio]()
+* Oct 17: [LangChain]()
+* Oct 24: [Fine-Tuning LLMs]()
+* Oct 31: [RAG]()
+* Nov 7: [Build a LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main)
 
 
 <!--
