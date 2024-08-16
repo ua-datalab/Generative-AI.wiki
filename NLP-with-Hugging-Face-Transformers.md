@@ -63,3 +63,17 @@ trainer.train()
 * [Attention Is All You Need](https://arxiv.org/abs/1706.03762). [arXiv:1706.03762v7](https://arxiv.org/abs/1706.03762v7) [cs.CL], 2017.
 * [BERT - [Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)](https://vishalramesh.substack.com/p/bert-read-a-paper-811b836141e9?s=w). Vishal R. [Machine Learning - The Science, The Engineering, and The Ops](https://vishalramesh.substack.com/), 2020.
 
+
+***
+
+
+Created: 08/16/2024 (C. Lizárraga); 
+Last update: 08/16/2024 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2024.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
