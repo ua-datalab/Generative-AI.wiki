@@ -4,7 +4,7 @@
 
 
 
-'''
+```
 import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 
@@ -51,7 +51,7 @@ trainer = Trainer(
 trainer.train()
 
 # Activity: Experiment with different pre-trained models and hyperparameters.
-'''
+```
 
 
 ## References
