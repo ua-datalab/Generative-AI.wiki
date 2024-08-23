@@ -56,6 +56,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
+* [Introduction to Hugging Face](https://github.com/ua-datalab/Generative-AI/wiki/Introduction-to-Hugging-Face)
 * [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
 * [Prompt Engineering Basics](https://github.com/ua-datalab/Workshops/wiki/Prompt-Engineering-Basics)
 
