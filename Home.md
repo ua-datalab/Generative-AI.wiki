@@ -55,6 +55,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 ## General 
 
 
+* [A self-guided introduction to Pytorch](https://github.com/ua-datalab/Generative-AI/wiki/A-self%E2%80%90guided-introduction-to-Pytorch)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [Introduction to Hugging Face](https://github.com/ua-datalab/Generative-AI/wiki/Introduction-to-Hugging-Face)
 * [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
