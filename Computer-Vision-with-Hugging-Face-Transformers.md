@@ -1,5 +1,5 @@
 
-### Overview of Computer Vision and Hugging Face Transformers Workshop
+### Overview of Computer Vision and Hugging Face Transformers
 
 **1. Introduction to Computer Vision:**
 Computer Vision (CV) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like facial recognition, object detection, and image classification.
