@@ -63,17 +63,15 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 ## Topics
 
-* Sep 5: [Introduction to Hugging Face](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Hugging-Face)
-* * Text: Classification, translation, summarization
-* * Vision: Diffusion, OCR, captioning, object detection 
-* * Audio: TTS, STT
-* Sep 12: [Getting started with Ollama]()
-* Oct 17: [LangChain]()
-* Sep 26: [Getting started with Phi 2.0]()
-* Oct 3: [Getting started with Gemini API]()
-* Oct 10: [Gradio]()
-* Oct 31: [RAG]()
-* Nov 7: [Build a LLMs from Scratch](https://github.com/rasbt/LLMs-from-scratch/tree/main)
+* [Introduction to NLP with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/NLP-with-Hugging-Face-Transformers)
+* [Computer Vision with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Computer-Vision-with-Hugging-Face-Transformers)
+* [Multimodal LLM with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Multimodal-LLM-with-Hugging-Face-Transformers)
+* [Running LLM locally: Ollama]()
+* [Introduction to Langchain]()
+* [Getting started with Phi-3]()
+* [Getting started with Gemini/Gemma]()
+* [Introduction to Gradio]()
+* [Introduction to Retrieval Augmented Generation (RAG)]()
 
 
 <!--
@@ -102,7 +100,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 Created: 06/10/2024 (C. Lizárraga)
 
-Updated: 06/30/2024 (C. Lizárraga)
+Updated: 08/22/2024 (C. Lizárraga)
 
 [Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
