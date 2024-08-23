@@ -122,7 +122,6 @@ model_loaded.to(device)
 - He, K., et al. (2016). Deep Residual Learning for Image Recognition. *Proceedings of the IEEE conference on computer vision and pattern recognition (CVPR)*.
 - Goodfellow, I., et al. (2016). Deep Learning. *MIT Press*.
 
-This self-guided session will equip participants with the basic skills to start working with PyTorch, laying the groundwork for more advanced sessions on Hugging Face Transformers and other deep learning tasks.
 
 ***
 
