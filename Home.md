@@ -55,7 +55,6 @@ Here you will find a collection for learning resources on Generative AI, Large L
 ## General 
 
 
-* [A self-guided introduction to Pytorch](https://github.com/ua-datalab/Generative-AI/wiki/A-self%E2%80%90guided-introduction-to-Pytorch)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
 * [Introduction to Hugging Face](https://github.com/ua-datalab/Generative-AI/wiki/Introduction-to-Hugging-Face)
 * [Introduction to LLMs](https://github.com/ua-datalab/LLM-Models/wiki/Introduction-to-Large-Language-Models)
@@ -75,6 +74,26 @@ Here you will find a collection for learning resources on Generative AI, Large L
 * [Introduction to Gradio]()
 * [Introduction to Retrieval Augmented Generation (RAG)]()
 
+***
+
+## Software Tools
+
+**MLflow**
+
+* [MLflow support for LLMs](https://mlflow.org/docs/latest/llms/index.html)
+* [Introduction to MLflow and Transformers](https://mlflow.org/docs/latest/llms/transformers/tutorials/text-generation/text-generation.html)
+* [MLflow Hugging Face Transformers integration](https://www.restack.io/docs/mlflow-knowledge-mlflow-huggingface-transformers)
+
+**DVC (Data Version Control)**
+
+* [DVC for VSCode](https://marketplace.visualstudio.com/items?itemName=Iterative.dvc)
+* [DVC Get Started: Experiments](https://github.com/iterative/example-get-started-experiments)
+
+**Other IDE**
+
+* [OpenHands](https://docs.all-hands.dev/) (Formerly known as Open Devin).
+
+***
 
 <!--
 * [Using ChatGPT in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Using-ChatGPT-in-Data-Science)
