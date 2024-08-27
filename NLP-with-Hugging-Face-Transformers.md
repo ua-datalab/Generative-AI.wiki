@@ -52,7 +52,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
 - **Tutorials and Blogs:**
   - [Hugging Face Blog](https://huggingface.co/blog) – Insights, tutorials, and updates on NLP and Transformers. 
   - [Mastering NLP with Hugging Face Transformers: Unveiling the Power of Pipelines](https://medium.com/@roshikanayanadhara/mastering-nlp-with-hugging-face-transformers-unveiling-the-power-of-pipelines-fb332aa8fb36). Roshika Nayanadhara. Medium, 2023.
- - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
+  - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
 
 
 **5. Factual References:**
