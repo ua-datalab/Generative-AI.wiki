@@ -15,7 +15,7 @@
 **2. Main NLP Tasks:**
 - **[Text classification](https://en.wikipedia.org/wiki/Document_classification):** Assigning categories or labels to text (e.g., spam detection, sentiment analysis).
 - **[Named-entity recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition):** Identifying and classifying entities (e.g., names, locations, dates) in text.
-- **[Machine translation]((https://en.wikipedia.org/wiki/Machine_translation)):** Translating text from one language to another.
+- **[Machine translation](https://en.wikipedia.org/wiki/Machine_translation):** Translating text from one language to another.
 - **[Question answering](https://en.wikipedia.org/wiki/Question_answering):** Finding answers to questions within a text.
 - **[Text summarization](https://en.wikipedia.org/wiki/Automatic_summarization):** Generating a concise summary of a longer text.
 - **[Part-of-speech (POS) tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging):** Labeling words in a sentence with their parts of speech (e.g., noun, verb, adjective).
@@ -31,27 +31,36 @@
 - **Interoperability:** Integration with popular [deep learning frameworks](https://developer.nvidia.com/deep-learning-frameworks) like [PyTorch](https://pytorch.org/get-started/locally/) and [TensorFlow](https://www.tensorflow.org/).
 
 **4. Learning Resources:**
+
 - **Books:**
   - [Speech and Language Processing. An Introduction to Natural Language Processing,
 Computational Linguistics, and Speech Recognition
 with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed, Aug 2024](https://web.stanford.edu/~jurafsky/slp3/ed3bookaug20_2024.pdf). Daniel Jurafsky and James H. Martin.
   - [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper.
   - [Transformers for Natural Language Processing](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition). Denis Rothman.
+
 - **Online Courses:**
   - [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) by Andrew Ng on Coursera (includes NLP-focused modules).
   - [Hugging Face Course](https://huggingface.co/course/chapter1) – A comprehensive guide to NLP with Transformers.
+  - [NLP Course](https://huggingface.co/learn/nlp-course/chapter1/1). Hugging Face.
+
 - **Documentation:**
   - [Hugging Face Transformers Documentation](https://huggingface.co/transformers/).
   - [spaCy Documentation](https://spacy.io/).
   - [NLTK Documentation](https://www.nltk.org/).
+
 - **Tutorials and Blogs:**
-  - [Hugging Face Blog](https://huggingface.co/blog) – Insights, tutorials, and updates on NLP and Transformers.
-  - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
+  - [Hugging Face Blog](https://huggingface.co/blog) – Insights, tutorials, and updates on NLP and Transformers. 
+  - [Mastering NLP with Hugging Face Transformers: Unveiling the Power of Pipelines](https://medium.com/@roshikanayanadhara/mastering-nlp-with-hugging-face-transformers-unveiling-the-power-of-pipelines-fb332aa8fb36). Roshika Nayanadhara. Medium, 2023.
+ - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
+
 
 **5. Factual References:**
 - Vaswani, A., et al. (2017). [Attention is All You Need](https://arxiv.org/abs/1706.03762v7). *arXiv preprint arXiv:1706.03762*.
 - Devlin, J., et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805v2). *arXiv preprint arXiv:1810.04805*.
 - Radford, A., et al. (2019). [Language Models are Unsupervised Multitask Learners](https://paperswithcode.com/paper/language-models-are-unsupervised-multitask). *OpenAI*.
+
+
 
 This workshop will introduce participants to the foundational concepts of NLP, its various tasks, and how [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) can be leveraged to tackle these tasks efficiently.
 
@@ -108,16 +117,6 @@ trainer.train()
 
 # Activity: Experiment with different pre-trained models and hyperparameters.
 ```
-
-
-## References
-
-### NLP
-* [NLP Course](https://huggingface.co/learn/nlp-course/chapter1/1). Hugging Face.
-* [Mastering NLP with Hugging Face Transformers: Unveiling the Power of Pipelines](https://medium.com/@roshikanayanadhara/mastering-nlp-with-hugging-face-transformers-unveiling-the-power-of-pipelines-fb332aa8fb36). Roshika Nayanadhara. Medium, 2023.
-* [Fine-Tune ViT for Image Classification with 🤗 Transformers](https://huggingface.co/blog/fine-tune-vit). Nate Raw. Hugging Face.
-* [Attention Is All You Need](https://arxiv.org/abs/1706.03762). [arXiv:1706.03762v7](https://arxiv.org/abs/1706.03762v7) [cs.CL], 2017.
-* [BERT - [Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805)](https://vishalramesh.substack.com/p/bert-read-a-paper-811b836141e9?s=w). Vishal R. [Machine Learning - The Science, The Engineering, and The Ops](https://vishalramesh.substack.com/), 2020.
 
 
 ***
