@@ -55,7 +55,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
   - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
 
 
-**5. Factual References:**
+**5. References:**
 - Vaswani, A., et al. (2017). [Attention is All You Need](https://arxiv.org/abs/1706.03762v7). *arXiv preprint arXiv:1706.03762*.
 - Devlin, J., et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805v2). *arXiv preprint arXiv:1810.04805*.
 - Radford, A., et al. (2019). [Language Models are Unsupervised Multitask Learners](https://paperswithcode.com/paper/language-models-are-unsupervised-multitask). *OpenAI*.
