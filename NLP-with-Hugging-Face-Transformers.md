@@ -2,36 +2,41 @@
 
 ## Hugging Face Transformers 
 
+<img src="https://images.unsplash.com/photo-1717501220374-9f4b2a3a60c9?q=80&w=1652&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=860>
+
+(Credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com)
 ***
 
-### Overview of NLP and Hugging Face Transformers session
+### Overview of NLP and [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) session
 
 **1. Introduction to NLP:**
-Natural Language Processing (NLP) is a field at the intersection of linguistics, computer science, and artificial intelligence. It focuses on the interaction between computers and human languages, enabling machines to understand, interpret, and generate human language. NLP powers applications like language translation, sentiment analysis, chatbots, and more.
+[Natural Language Processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) is a field at the intersection of linguistics, computer science, and artificial intelligence. It focuses on the interaction between computers and human languages, enabling machines to understand, interpret, and generate human language. NLP powers applications like [language translation](https://en.wikipedia.org/wiki/Machine_translation), [sentiment analysis](https://en.wikipedia.org/wiki/Sentiment_analysis), [chatbots](https://en.wikipedia.org/wiki/Chatbot), and more.
 
 **2. Main NLP Tasks:**
-- **Text Classification:** Assigning categories or labels to text (e.g., spam detection, sentiment analysis).
-- **Named Entity Recognition (NER):** Identifying and classifying entities (e.g., names, locations, dates) in text.
-- **Machine Translation:** Translating text from one language to another.
-- **Question Answering:** Finding answers to questions within a text.
-- **Text Summarization:** Generating a concise summary of a longer text.
-- **Part-of-Speech (POS) Tagging:** Labeling words in a sentence with their parts of speech (e.g., noun, verb, adjective).
-- **Speech Recognition:** Converting spoken language into text.
-- **Language Modeling:** Predicting the next word in a sentence or generating text.
+- **[Text classification](https://en.wikipedia.org/wiki/Document_classification):** Assigning categories or labels to text (e.g., spam detection, sentiment analysis).
+- **[Named-entity recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition):** Identifying and classifying entities (e.g., names, locations, dates) in text.
+- **[Machine translation]((https://en.wikipedia.org/wiki/Machine_translation)):** Translating text from one language to another.
+- **[Question answering](https://en.wikipedia.org/wiki/Question_answering):** Finding answers to questions within a text.
+- **[Text summarization](https://en.wikipedia.org/wiki/Automatic_summarization):** Generating a concise summary of a longer text.
+- **[Part-of-speech (POS) tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging):** Labeling words in a sentence with their parts of speech (e.g., noun, verb, adjective).
+- **[Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition):** Converting spoken language into text.
+- **[Language modeling](https://en.wikipedia.org/wiki/Language_model):** Predicting the next word in a sentence or generating text.
 
-**3. Advantages of Hugging Face Transformers:**
-- **Pre-trained Models:** Access to a vast library of pre-trained models that can be fine-tuned for specific tasks, reducing the need for large amounts of labeled data.
+**3. Advantages of [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index):**
+- **[Pre-trained Models](https://en.wikipedia.org/wiki/Generative_pre-trained_transformer):** Access to a vast library of pre-trained models that can be fine-tuned for specific tasks, reducing the need for large amounts of labeled data.
 - **Ease of Use:** User-friendly APIs that simplify model deployment and integration into applications.
-- **State-of-the-Art Performance:** Many models in the Hugging Face library achieve cutting-edge performance on various NLP tasks.
-- **Community and Support:** A large, active community and extensive documentation provide strong support for developers.
+- **State-of-the-Art Performance:** Many models in the [Hugging Face library](https://huggingface.co/) achieve cutting-edge performance on various NLP tasks.
+- **Community and Support:** A large, active community and extensive documentation strongly support developers.
 - **Flexibility:** Support for a wide range of tasks, including text classification, question answering, translation, and more.
-- **Interoperability:** Integration with popular deep learning frameworks like PyTorch and TensorFlow.
+- **Interoperability:** Integration with popular [deep learning frameworks](https://developer.nvidia.com/deep-learning-frameworks) like [PyTorch](https://pytorch.org/get-started/locally/) and [TensorFlow](https://www.tensorflow.org/).
 
 **4. Learning Resources:**
 - **Books:**
-  - "Speech and Language Processing" by Daniel Jurafsky and James H. Martin.
-  - "Natural Language Processing with Python" by Steven Bird, Ewan Klein, and Edward Loper.
-  - "Transformers for Natural Language Processing" by Denis Rothman.
+  - [Speech and Language Processing. An Introduction to Natural Language Processing,
+Computational Linguistics, and Speech Recognition
+with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed, Aug 2024](https://web.stanford.edu/~jurafsky/slp3/ed3bookaug20_2024.pdf). Daniel Jurafsky and James H. Martin.
+  - [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper.
+  - [Transformers for Natural Language Processing](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition). Denis Rothman.
 - **Online Courses:**
   - [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) by Andrew Ng on Coursera (includes NLP-focused modules).
   - [Hugging Face Course](https://huggingface.co/course/chapter1) – A comprehensive guide to NLP with Transformers.
@@ -44,11 +49,11 @@ Natural Language Processing (NLP) is a field at the intersection of linguistics,
   - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
 
 **5. Factual References:**
-- Vaswani, A., et al. (2017). Attention is All You Need. *arXiv preprint arXiv:1706.03762*.
-- Devlin, J., et al. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. *arXiv preprint arXiv:1810.04805*.
-- Radford, A., et al. (2019). Language Models are Unsupervised Multitask Learners. *OpenAI*.
+- Vaswani, A., et al. (2017). [Attention is All You Need](https://arxiv.org/abs/1706.03762v7). *arXiv preprint arXiv:1706.03762*.
+- Devlin, J., et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805v2). *arXiv preprint arXiv:1810.04805*.
+- Radford, A., et al. (2019). [Language Models are Unsupervised Multitask Learners](https://paperswithcode.com/paper/language-models-are-unsupervised-multitask). *OpenAI*.
 
-This workshop will introduce participants to the foundational concepts of NLP, the various tasks it encompasses, and how Hugging Face Transformers can be leveraged to tackle these tasks efficiently.
+This workshop will introduce participants to the foundational concepts of NLP, its various tasks, and how [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) can be leveraged to tackle these tasks efficiently.
 
 
 
@@ -119,7 +124,7 @@ trainer.train()
 
 
 Created: 08/16/2024 (C. Lizárraga); 
-Last update: 08/16/2024 (C. Lizárraga)
+Last update: 08/26/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
