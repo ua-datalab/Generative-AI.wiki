@@ -115,6 +115,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 * [State of GPT](https://karpathy.ai/stateofgpt.pdf). Andrej Karpathy. OpenAI. May 23, 2023. 
 * [The best practices of RAG](https://pub.towardsai.net/the-best-practices-of-rag-300e313322e6)
 * [The Practical Guide for Large Language Models](https://github.com/Mooler0410/LLMsPracticalGuide). (Based on [Arxiv paper: Harnessing the Power of LLMs in Practice: A Survey on ChatGPT and Beyond](https://arxiv.org/abs/2304.13712v2))
+* [Transformer Explainer](https://poloclub.github.io/transformer-explainer/). [Aeree Cho](https://aereeeee.github.io/), [Grace C. Kim](https://www.linkedin.com/in/chaeyeonggracekim/), [Alexander Karpekov](https://alexkarpekov.com/), [Alec Helbling](https://alechelbling.com/), [Jay Wang](https://zijie.wang/), [Seongmin Lee](https://seongmin.xyz/), [Benjamin Hoover](https://bhoov.com/), and [Polo Chau](https://poloclub.github.io/polochau/) at the Georgia Institute of Technology.
 
 
 ***
