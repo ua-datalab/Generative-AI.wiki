@@ -179,12 +179,13 @@ Models only understand numbers, so when we provided our `input_ids` as vectors i
 
 ## References
 
+* [Transformer Explainer](https://poloclub.github.io/transformer-explainer/). [Aeree Cho](https://aereeeee.github.io/), [Grace C. Kim](https://www.linkedin.com/in/chaeyeonggracekim/), [Alexander Karpekov](https://alexkarpekov.com/), [Alec Helbling](https://alechelbling.com/), [Jay Wang](https://zijie.wang/), [Seongmin Lee](https://seongmin.xyz/), [Benjamin Hoover](https://bhoov.com/), and [Polo Chau](https://poloclub.github.io/polochau/) at the Georgia Institute of Technology.
 * [Transformers](https://huggingface.co/docs/transformers/index). Hugging Face Docs.
 * [What Transformers can do](https://huggingface.co/docs/transformers/en/task_summary). Hugging Face Docs.
 
 ***
 
-Created: 06/11/2024 (C. Lizárraga); Last update: 06/30/2024 (C. Lizárraga)
+Created: 06/11/2024 (C. Lizárraga); Last update: 08/26/2024 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona.
 
