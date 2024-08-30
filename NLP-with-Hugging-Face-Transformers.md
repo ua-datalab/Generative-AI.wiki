@@ -2,7 +2,7 @@
 
 ## Hugging Face Transformers 
 
-<img src="https://images.unsplash.com/photo-1717501220374-9f4b2a3a60c9?q=80&w=1652&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=860>
+<img src="https://images.unsplash.com/photo-1717501220374-9f4b2a3a60c9?q=80&w=1652&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=800>
 
 (Credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com)
 ***
@@ -51,6 +51,7 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
 
 - **Tutorials and Blogs:**
   - [Hugging Face Blog](https://huggingface.co/blog) – Insights, tutorials, and updates on NLP and Transformers. 
+  - [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/ch01.html). | [Code](https://github.com/nlp-with-transformers/notebooks). [Natural Language Processing with Transformers Book](https://transformersbook.com/). Lewis Tunstall, Leandro von Werra, and Thomas Wolf. O'Rielly.  
   - [Mastering NLP with Hugging Face Transformers: Unveiling the Power of Pipelines](https://medium.com/@roshikanayanadhara/mastering-nlp-with-hugging-face-transformers-unveiling-the-power-of-pipelines-fb332aa8fb36). Roshika Nayanadhara. Medium, 2023.
   - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
 
