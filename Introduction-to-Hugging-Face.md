@@ -12,7 +12,7 @@
 
 [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) are a form of [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) architecture used in [machine learning](https://en.wikipedia.org/wiki/Machine_learning). They transform input data into a format that a model can process by learning the context and relationships within sequential data. Transformers employ strategies known as [attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)) or self-attention to discern how data components influence and rely on each other. For instance, a transformer model can comprehend a word's meaning by evaluating the preceding and following words. This capability allows the model to accurately translate words, even when they have multiple meanings.
 
-[<img src="https://github.com/ua-datalab/Generative-AI/blob/main/images/TransformerExplainer.png" width=640>](https://poloclub.github.io/transformer-explainer/)
+[<img src="https://github.com/ua-datalab/Generative-AI/blob/main/images/TransformerExplainer.png" width=840>](https://poloclub.github.io/transformer-explainer/)
 
 (Transformer Explainer. A. Choo, et al.)
 
@@ -21,6 +21,8 @@ Transformers represent an evolution of the encoder-decoder architecture. Origina
 ### What Transformers can do
 
 Transformers is a library of pretrained state-of-the-art models for [natural language processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing), [computer vision](https://en.wikipedia.org/wiki/Computer_vision), and [audio](https://en.wikipedia.org/wiki/Audio_signal_processing) and [speech processing](https://en.wikipedia.org/wiki/Speech_processing) tasks. Not only does the library contain Transformer models, but it also has non-Transformer models like modern [convolutional networks](https://en.wikipedia.org/wiki/Convolutional_neural_network) for computer vision tasks.
+
+<img src="https://github.com/ua-datalab/Generative-AI/blob/main/images/HistoryGenerativeAI.png" width=840>
 
 ***
 
@@ -184,6 +186,7 @@ Models only understand numbers, so when we provided our `input_ids` as vectors i
 
 ## References
 
+* [A Comprehensive Survey of AI-Generated Content (AIGC): A History of Generative AI from GAN to ChatGPT](https://arxiv.org/abs/2303.04226). Cao, Y., Li, S., Liu, Y., Yan, Z., Dai, Y., Yu, P. S., & Sun, L. (2023). ArXiv. /abs/2303.04226
 * [Transformer Explainer](https://poloclub.github.io/transformer-explainer/). [Aeree Cho](https://aereeeee.github.io/), [Grace C. Kim](https://www.linkedin.com/in/chaeyeonggracekim/), [Alexander Karpekov](https://alexkarpekov.com/), [Alec Helbling](https://alechelbling.com/), [Jay Wang](https://zijie.wang/), [Seongmin Lee](https://seongmin.xyz/), [Benjamin Hoover](https://bhoov.com/), and [Polo Chau](https://poloclub.github.io/polochau/) at the Georgia Institute of Technology.
 * [Transformers](https://huggingface.co/docs/transformers/index). Hugging Face Docs.
 * [What Transformers can do](https://huggingface.co/docs/transformers/en/task_summary). Hugging Face Docs.
