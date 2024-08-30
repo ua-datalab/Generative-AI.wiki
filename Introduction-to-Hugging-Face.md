@@ -12,6 +12,10 @@
 
 [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)) are a form of [neural network](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)) architecture used in [machine learning](https://en.wikipedia.org/wiki/Machine_learning). They transform input data into a format that a model can process by learning the context and relationships within sequential data. Transformers employ strategies known as [attention](https://en.wikipedia.org/wiki/Attention_(machine_learning)) or self-attention to discern how data components influence and rely on each other. For instance, a transformer model can comprehend a word's meaning by evaluating the preceding and following words. This capability allows the model to accurately translate words, even when they have multiple meanings.
 
+[<img src="https://github.com/ua-datalab/Generative-AI/blob/main/images/TransformerExplainer.png" width=480>](https://poloclub.github.io/transformer-explainer/)
+
+(Transformer Explainer. A. Choo, et al.)
+
 Transformers represent an evolution of the encoder-decoder architecture. Originally, they were developed for neural machine translation. Their applications range widely, encompassing tasks such as text and speech translation, DNA and protein understanding, drug discovery, and medical research.
 
 ### What Transformers can do
