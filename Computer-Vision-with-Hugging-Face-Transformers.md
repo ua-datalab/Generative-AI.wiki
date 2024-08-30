@@ -1,6 +1,12 @@
 
 ### Overview of Computer Vision and Hugging Face Transformers
 
+<img src="https://images.unsplash.com/photo-1717501219291-29f30b728f86?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+(Credit: [Google DeepMind](https://unsplash.com/@googledeepmind). Unsplash.com)
+
+***
+
 **1. Introduction to Computer Vision**
 
 Computer Vision (CV) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like facial recognition, object detection, and image classification.
