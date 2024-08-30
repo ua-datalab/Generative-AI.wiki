@@ -1,10 +1,12 @@
 
 ### Overview of Computer Vision and Hugging Face Transformers
 
-**1. Introduction to Computer Vision:**
+**1. Introduction to Computer Vision**
+
 Computer Vision (CV) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like facial recognition, object detection, and image classification.
 
-**2. Main Computer Vision Tasks:**
+**2. Main Computer Vision Tasks**
+
 - **Image Classification:** Assigning a label or category to an image (e.g., identifying whether an image contains a cat or a dog).
 - **Object Detection:** Identifying and localizing objects within an image (e.g., detecting multiple objects in a single image with bounding boxes).
 - **Semantic Segmentation:** Classifying each pixel in an image into a category (e.g., distinguishing between the background and different objects).
@@ -14,7 +16,8 @@ Computer Vision (CV) is a field of artificial intelligence that enables machines
 - **Pose Estimation:** Predicting the pose or position of a person or object in an image.
 - **Optical Character Recognition (OCR):** Converting text from images into machine-encoded text.
 
-**3. Advantages of Hugging Face Transformers for Computer Vision:**
+**3. Advantages of Hugging Face Transformers for Computer Vision**
+
 - **Vision Transformers (ViT):** Hugging Face supports Vision Transformers, which apply the Transformer architecture to image data, enabling state-of-the-art performance on tasks like image classification and segmentation.
 - **Pre-trained Models:** Access to pre-trained models that can be fine-tuned for specific CV tasks, reducing the need for extensive computational resources and labeled data.
 - **Interdisciplinary Application:** Integration of vision and language tasks (e.g., image captioning, visual question answering) using multi-modal transformers.
@@ -22,26 +25,28 @@ Computer Vision (CV) is a field of artificial intelligence that enables machines
 - **Community Support:** Extensive documentation and a large community contribute to a rich ecosystem for developers working on CV tasks.
 - **Flexibility:** Models like CLIP (Contrastive Language–Image Pretraining) allow for innovative tasks such as zero-shot image classification, where models can classify images without task-specific training data.
 
-**4. Learning Resources:**
+**4. Learning Resources**
 - **Books:**
   - "Deep Learning for Computer Vision" by Rajalingappaa Shanmugamani.
   - "Computer Vision: Algorithms and Applications" by Richard Szeliski.
   - "Hands-On Computer Vision with TensorFlow 2" by Benjamin Planche and Eliot Andres.
+- **Papers:**
+  - [Papers with Code: Computer Vision](https://paperswithcode.com/area/computer-vision)
 - **Online Courses:**
   - [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) by Andrew Ng on Coursera (includes a module on CV).
-  - [Stanford CS231n: Convolutional Neural Networks for Visual Recognition](http://cs231n.stanford.edu/) – A comprehensive course on computer vision.
+  - [Stanford CS231n: Deep Learning for Computer Vision](http://cs231n.stanford.edu/) – A comprehensive course on computer vision.
   - [Hugging Face Course](https://huggingface.co/course/chapter5) – Specific chapters on Vision Transformers and CV tasks.
 - **Documentation:**
   - [Hugging Face Vision Documentation](https://huggingface.co/docs/transformers/model_doc/vit) – Information on using Vision Transformers with Hugging Face.
   - [OpenCV Documentation](https://docs.opencv.org/) – Extensive documentation on the popular OpenCV library for computer vision.
 - **Tutorials and Blogs:**
-  - [Hugging Face Blog](https://huggingface.co/blog) – Articles on the latest advancements in CV with Transformers.
-  - [Papers with Code](https://paperswithcode.com/) – Up-to-date repositories and leaderboards for CV tasks.
+  - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
+  - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI
 
 **5. Factual References:**
-- Dosovitskiy, A., et al. (2021). An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale. *arXiv preprint arXiv:2010.11929*.
-- Radford, A., et al. (2021). Learning Transferable Visual Models From Natural Language Supervision. *arXiv preprint arXiv:2103.00020*.
-- He, K., et al. (2016). Deep Residual Learning for Image Recognition. *Proceedings of the IEEE conference on computer vision and pattern recognition (CVPR)*.
+- Dosovitskiy, A., et al. (2021). [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929v2). *arXiv preprint arXiv:2010.11929*.
+- Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
+- He, K., et al. (2016). [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385v1). *arXiv preprint arXiv:1512.03385v1*.
 
 This workshop will introduce participants to the core concepts of Computer Vision, the various tasks it involves, and how Hugging Face Transformers can be effectively utilized to advance these tasks.
 
