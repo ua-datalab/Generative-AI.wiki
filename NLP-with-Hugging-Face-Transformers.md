@@ -41,6 +41,9 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
   - [Natural Language Processing with Python](https://www.nltk.org/book/). Steven Bird, Ewan Klein, and Edward Loper.
   - [Transformers for Natural Language Processing](https://github.com/Denis2054/Transformers-for-NLP-2nd-Edition). Denis Rothman.
 
+- **Papers:**
+  - [Papers with Code: Natural Language Processing](https://paperswithcode.com/area/natural-language-processing) 
+
 - **Online Courses:**
   - [Deep Learning Specialization](https://www.coursera.org/specializations/deep-learning) by Andrew Ng on Coursera (includes NLP-focused modules).
   - [Hugging Face Course](https://huggingface.co/course/chapter1) – A comprehensive guide to NLP with Transformers.
