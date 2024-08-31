@@ -15,14 +15,14 @@
 
 **2. Main NLP Tasks**
 
-- **[Text classification](https://en.wikipedia.org/wiki/Document_classification):** Assigning categories or labels to text (e.g., spam detection, sentiment analysis).
-- **[Named-entity recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition):** Identifying and classifying entities (e.g., names, locations, dates) in text.
-- **[Machine translation](https://en.wikipedia.org/wiki/Machine_translation):** Translating text from one language to another.
-- **[Question answering](https://en.wikipedia.org/wiki/Question_answering):** Finding answers to questions within a text.
-- **[Text summarization](https://en.wikipedia.org/wiki/Automatic_summarization):** Generating a concise summary of a longer text.
-- **[Part-of-speech (POS) tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging):** Labeling words in a sentence with their parts of speech (e.g., noun, verb, adjective).
-- **[Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition):** Converting spoken language into text.
-- **[Language modeling](https://en.wikipedia.org/wiki/Language_model):** Predicting the next word in a sentence or generating text.
+- **[Text classification](https://en.wikipedia.org/wiki/Document_classification):** Assigning categories or labels to text (e.g., spam detection, sentiment analysis). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/sequence_classification)). 
+- **[Named-entity recognition (NER)](https://en.wikipedia.org/wiki/Named-entity_recognition):** Identifying and classifying entities (e.g., names, locations, dates) in text. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/token_classification)). 
+- **[Machine translation](https://en.wikipedia.org/wiki/Machine_translation):** Translating text from one language to another. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/translation)). 
+- **[Question answering](https://en.wikipedia.org/wiki/Question_answering):** Finding answers to questions within a text. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/question_answering)). 
+- **[Text summarization](https://en.wikipedia.org/wiki/Automatic_summarization):** Generating a concise summary of a longer text. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/summarization)). 
+- **[Part-of-speech (POS) tagging](https://en.wikipedia.org/wiki/Part-of-speech_tagging):** Labeling words in a sentence with their parts of speech (e.g., noun, verb, adjective). (See [HF Tutorial]()). 
+- **[Speech Recognition](https://en.wikipedia.org/wiki/Speech_recognition):** Converting spoken language into text. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/asr)). 
+- **[Language modeling](https://en.wikipedia.org/wiki/Language_model):** Predicting the next word in a sentence or generating text. (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/language_modeling)). 
 
 **3. Advantages of [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index)**
 
