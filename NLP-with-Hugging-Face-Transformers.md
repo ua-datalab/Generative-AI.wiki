@@ -59,6 +59,8 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
   - [Natural Language Processing with Transformers](https://www.oreilly.com/library/view/natural-language-processing/9781098136789/ch01.html). | [Code](https://github.com/nlp-with-transformers/notebooks). [Natural Language Processing with Transformers Book](https://transformersbook.com/). Lewis Tunstall, Leandro von Werra, and Thomas Wolf. O'Rielly.  
   - [Mastering NLP with Hugging Face Transformers: Unveiling the Power of Pipelines](https://medium.com/@roshikanayanadhara/mastering-nlp-with-hugging-face-transformers-unveiling-the-power-of-pipelines-fb332aa8fb36). Roshika Nayanadhara. Medium, 2023.
   - [How to Use Hugging Face Pipelines?](https://towardsai.net/p/l/how-to-use-hugging-face-pipelines). Towards AI. 
+  - [Primers: NLP Tasks](https://aman.ai/primers/ai/nlp-tasks/). [Aman.ai](https://aman.ai/primers/ai/).
+  - [Primers: Transformers](https://aman.ai/primers/ai/transformers/). [Aman.ai](https://aman.ai/primers/ai/).
   - [Towards Data Science](https://towardsdatascience.com/) – Articles on NLP and AI.
 
 
