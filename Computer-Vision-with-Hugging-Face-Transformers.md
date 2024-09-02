@@ -9,18 +9,18 @@
 
 **1. Introduction to Computer Vision**
 
-Computer Vision (CV) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like facial recognition, object detection, and image classification.
+[Computer Vision (CV)](https://en.wikipedia.org/wiki/Computer_vision) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like [facial recognition](https://en.wikipedia.org/wiki/Facial_recognition_system), [object detection](https://en.wikipedia.org/wiki/Object_detection), and image classification.
 
 **2. Main Computer Vision Tasks**
 
-- **Image Classification:** Assigning a label or category to an image (e.g., identifying whether an image contains a cat or a dog).
-- **Object Detection:** Identifying and localizing objects within an image (e.g., detecting multiple objects in a single image with bounding boxes).
-- **Semantic Segmentation:** Classifying each pixel in an image into a category (e.g., distinguishing between the background and different objects).
-- **Instance Segmentation:** Identifying individual instances of objects in an image, providing pixel-level masks for each object.
-- **Image Generation:** Creating new images from a dataset or based on a given input (e.g., generating high-resolution images from text descriptions).
-- **Face Recognition:** Identifying or verifying a person based on facial features from an image.
-- **Pose Estimation:** Predicting the pose or position of a person or object in an image.
-- **Optical Character Recognition (OCR):** Converting text from images into machine-encoded text.
+- [**Image Classification:**](https://en.wikipedia.org/wiki/Contextual_image_classification) Assigning a label or category to an image (e.g., identifying whether an image contains a cat or a dog). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/image_classification)).
+- [**Object Detection:**](https://en.wikipedia.org/wiki/Object_detection) Identifying and localizing objects within an image (e.g., detecting multiple objects in a single image with bounding boxes). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/object_detection)).
+- [**Semantic Segmentation:**](https://en.wikipedia.org/wiki/Image_segmentation) Classifying each pixel in an image into a category (e.g., distinguishing between the background and different objects). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/semantic_segmentation)).
+- [**Instance Segmentation:**](https://en.wikipedia.org/wiki/Image_segmentation) Identifying individual instances of objects in an image, providing pixel-level masks for each object. (See [HF Tutorial](https://huggingface.co/docs/transformers/v4.44.2/en/tasks/semantic_segmentation#types-of-segmentation)).
+- [**Image Generation:**](https://en.wikipedia.org/wiki/Text-to-image_model) Creating new images from a dataset or based on a given input (e.g., generating high-resolution images from text descriptions). (See [HF Tutorial]()).
+- [**Face Recognition:**](https://en.wikipedia.org/wiki/Facial_recognition_system) Identifying or verifying a person based on facial features from an image. (See [HF Tutorial]()).
+- [**Pose Estimation:**](https://en.wikipedia.org/wiki/3D_pose_estimation) Predicting the pose or position of a person or object in an image. (See [HF Tutorial]()).
+- [**Optical Character Recognition (OCR):**](https://en.wikipedia.org/wiki/Optical_character_recognition) Converting text from images into machine-encoded text. (See [HF Tutorial](https://huggingface.co/docs/transformers/v4.44.2/en/model_summary#mm-encoder-decoder)).
 
 **3. Advantages of Hugging Face Transformers for Computer Vision**
 
