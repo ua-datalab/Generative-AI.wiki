@@ -24,12 +24,12 @@
 
 **3. Advantages of Hugging Face Transformers for Computer Vision**
 
-- **Vision Transformers (ViT):** Hugging Face supports Vision Transformers, which apply the Transformer architecture to image data, enabling state-of-the-art performance on tasks like image classification and segmentation.
-- **Pre-trained Models:** Access to pre-trained models that can be fine-tuned for specific CV tasks, reducing the need for extensive computational resources and labeled data.
+- [**Vision Transformers (ViT):**](https://aman.ai/primers/ai/vit/) Hugging Face supports Vision Transformers, which apply the Transformer architecture to image data, enabling state-of-the-art performance on tasks like image classification and segmentation.
+- [**Pre-trained Models:**](https://aman.ai/primers/ai/vision-language-models/) Access to pre-trained models that can be fine-tuned for specific CV tasks, reducing the need for extensive computational resources and labeled data.
 - **Interdisciplinary Application:** Integration of vision and language tasks (e.g., image captioning, visual question answering) using multi-modal transformers.
 - **Ease of Use:** User-friendly APIs make it simple to apply complex models to CV tasks without needing to build them from scratch.
 - **Community Support:** Extensive documentation and a large community contribute to a rich ecosystem for developers working on CV tasks.
-- **Flexibility:** Models like CLIP (Contrastive Language–Image Pretraining) allow for innovative tasks such as zero-shot image classification, where models can classify images without task-specific training data.
+- **Flexibility:** [Models like CLIP (Contrastive Language–Image Pretraining)](https://aman.ai/primers/ai/CLIP/) allow for innovative tasks such as [zero-shot image classification](https://aman.ai/primers/ai/CLIP/#zero-shot-clip), where models can classify images without task-specific training data.
 
 **4. Learning Resources**
 - **Books:**
