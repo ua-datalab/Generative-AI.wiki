@@ -52,7 +52,7 @@ The efficacy of an LLM depends largely on its training process, which includes p
 ***
 Here you will find a collection for learning resources on Generative AI, Large Language Models and Applications.
 
-## General 
+## General references
 
 * [A self-guided introduction to Pytorch](https://github.com/ua-datalab/Generative-AI/wiki/A-self%E2%80%90guided-introduction-to-Pytorch)
 * [AI Tools Landscape](https://github.com/ua-datalab/Workshops/wiki/AI-Tools-Landscape)
@@ -64,15 +64,15 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 ## Topics
 
-* [Introduction to NLP with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/NLP-with-Hugging-Face-Transformers)
-* [Computer Vision with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Computer-Vision-with-Hugging-Face-Transformers)
-* [Multimodal LLM with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Multimodal-LLM-with-Hugging-Face-Transformers)
-* [Running LLM locally: Ollama]()
-* [Introduction to Langchain]()
-* [Getting started with Phi-3]()
-* [Getting started with Gemini/Gemma]()
-* [Introduction to Gradio]()
-* [Introduction to Retrieval Augmented Generation (RAG)]()
+1. [Introduction to NLP with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/NLP-with-Hugging-Face-Transformers)
+2. [Computer Vision with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Computer-Vision-with-Hugging-Face-Transformers)
+3. [Multimodal LLM with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Multimodal-LLM-with-Hugging-Face-Transformers)
+4. [Running LLM locally: Ollama]()
+5. [Introduction to Langchain]()
+6. [Getting started with Phi-3]()
+7. [Getting started with Gemini/Gemma]()
+8. [Introduction to Gradio]()
+9. [Introduction to Retrieval Augmented Generation (RAG)]()
 
 ***
 
