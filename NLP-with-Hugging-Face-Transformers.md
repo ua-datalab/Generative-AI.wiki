@@ -6,6 +6,8 @@
 
 (Credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com)
 ***
+You may want to check: [Introduction to Hugging Face](https://github.com/ua-datalab/Generative-AI/wiki/Introduction-to-Hugging-Face)
+***
 
 ## Overview of NLP and [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) session
 
