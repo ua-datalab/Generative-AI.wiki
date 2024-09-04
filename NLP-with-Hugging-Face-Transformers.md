@@ -69,10 +69,11 @@ with Language Models](https://web.stanford.edu/~jurafsky/slp3/) | [PDF draft 3ed
 - Devlin, J., et al. (2019). [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/abs/1810.04805v2). *arXiv preprint arXiv:1810.04805*.
 - Radford, A., et al. (2019). [Language Models are Unsupervised Multitask Learners](https://paperswithcode.com/paper/language-models-are-unsupervised-multitask). *OpenAI*.
 
-
-
 This workshop will introduce participants to the foundational concepts of NLP, its various tasks, and how [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) can be leveraged to tackle these tasks efficiently.
 
+### 6. Jupyter Notebook example
+
+Open and run the following [Jupyter Notebook in Google Colab](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_NLP.ipynb).
 
 
 ***
