@@ -49,10 +49,15 @@
   - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
   - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI
 
-### 5. Factual References
+### 5. References
 - Dosovitskiy, A., et al. (2021). [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929v2). *arXiv preprint arXiv:2010.11929*.
 - Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
 - He, K., et al. (2016). [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385v1). *arXiv preprint arXiv:1512.03385v1*.
+* [A complete Hugging Face tutorial: how to build and train a vision transformer](https://theaisummer.com/hugging-face-vit/). [Sergios Karagiannakos](https://theaisummer.com/author/Sergios-Karagiannakos/), 2021.
+* [Training a Classifier](https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html). [Deep Learning with PyTorch: A 60 Minute Blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html). Pytorch.org. 
+* [Training an object detector from scratch in PyTorch](https://pyimagesearch.com/2021/11/01/training-an-object-detector-from-scratch-in-pytorch/). [Devjyoti Chakraborty](https://pyimagesearch.com/author/devjyoti/), 2021.
+* [HARK-OPENCV](https://hark.jp/packages/opencv/).
+
 
 ### 6. Examples
 
@@ -98,15 +103,6 @@ def preprocess_image(image):
 # Activity: Try different image classification datasets and experiment with data augmentation.
 
 ```
-
-
-## References for Computer Vision
-
-* [A complete Hugging Face tutorial: how to build and train a vision transformer](https://theaisummer.com/hugging-face-vit/). [Sergios Karagiannakos](https://theaisummer.com/author/Sergios-Karagiannakos/), 2021.
-* [Training a Classifier](https://pytorch.org/tutorials/beginner/blitz/cifar10_tutorial.html). [Deep Learning with PyTorch: A 60 Minute Blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html). Pytorch.org. 
-* [Training an object detector from scratch in PyTorch](https://pyimagesearch.com/2021/11/01/training-an-object-detector-from-scratch-in-pytorch/). [Devjyoti Chakraborty](https://pyimagesearch.com/author/devjyoti/), 2021.
-* [HARK-OPENCV](https://hark.jp/packages/opencv/).
-
 
 ***
 
