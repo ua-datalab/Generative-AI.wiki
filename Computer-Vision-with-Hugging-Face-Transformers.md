@@ -1,5 +1,5 @@
 
-### Overview of Computer Vision and Hugging Face Transformers
+## Overview of Computer Vision and Hugging Face Transformers
 
 <img src="https://images.unsplash.com/photo-1717501219291-29f30b728f86?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
 
@@ -7,11 +7,11 @@
 
 ***
 
-**1. Introduction to Computer Vision**
+### 1. Introduction to Computer Vision
 
 [Computer Vision (CV)](https://en.wikipedia.org/wiki/Computer_vision) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like [facial recognition](https://en.wikipedia.org/wiki/Facial_recognition_system), [object detection](https://en.wikipedia.org/wiki/Object_detection), and image classification.
 
-**2. Main Computer Vision Tasks**
+### 2. Main Computer Vision Tasks
 
 - [**Image Classification:**](https://en.wikipedia.org/wiki/Contextual_image_classification) Assigning a label or category to an image (e.g., identifying whether an image contains a cat or a dog). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/image_classification)).
 - [**Object Detection:**](https://en.wikipedia.org/wiki/Object_detection) Identifying and localizing objects within an image (e.g., detecting multiple objects in a single image with bounding boxes). (See [HF Tutorial](https://huggingface.co/docs/transformers/en/tasks/object_detection)).
@@ -22,7 +22,7 @@
 - [**Pose Estimation:**](https://en.wikipedia.org/wiki/3D_pose_estimation) Predicting the pose or position of a person or object in an image. (See [HF Tutorial]()).
 - [**Optical Character Recognition (OCR):**](https://en.wikipedia.org/wiki/Optical_character_recognition) Converting text from images into machine-encoded text. (See [HF Tutorial](https://huggingface.co/docs/transformers/v4.44.2/en/model_summary#mm-encoder-decoder)).
 
-**3. Advantages of Hugging Face Transformers for Computer Vision**
+### 3. Advantages of Hugging Face Transformers for Computer Vision
 
 - [**Vision Transformers (ViT):**](https://aman.ai/primers/ai/vit/) Hugging Face supports Vision Transformers, which apply the Transformer architecture to image data, enabling state-of-the-art performance on tasks like image classification and segmentation.
 - [**Pre-trained Models:**](https://aman.ai/primers/ai/vision-language-models/) Access to pre-trained models that can be fine-tuned for specific CV tasks, reducing the need for extensive computational resources and labeled data.
@@ -31,7 +31,7 @@
 - **Community Support:** Extensive documentation and a large community contribute to a rich ecosystem for developers working on CV tasks.
 - **Flexibility:** [Models like CLIP (Contrastive Language–Image Pretraining)](https://aman.ai/primers/ai/CLIP/) allow for innovative tasks such as [zero-shot image classification](https://aman.ai/primers/ai/CLIP/#zero-shot-clip), where models can classify images without task-specific training data.
 
-**4. Learning Resources**
+### 4. Learning Resources
 - **Books:**
   - "Deep Learning for Computer Vision" by Rajalingappaa Shanmugamani.
   - "Computer Vision: Algorithms and Applications" by Richard Szeliski.
@@ -49,10 +49,14 @@
   - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
   - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI
 
-**5. Factual References:**
+### 5. Factual References
 - Dosovitskiy, A., et al. (2021). [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929v2). *arXiv preprint arXiv:2010.11929*.
 - Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
 - He, K., et al. (2016). [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385v1). *arXiv preprint arXiv:1512.03385v1*.
+
+### 6. Examples
+
+Read and execute in Google Colab the next [Jupyter Notebook example](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_CV.ipynb).
 
 This workshop will introduce participants to the core concepts of Computer Vision, the various tasks it involves, and how Hugging Face Transformers can be effectively utilized to advance these tasks.
 
