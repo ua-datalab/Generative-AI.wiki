@@ -49,7 +49,7 @@
   - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
   - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI
 
-### 5. References
+### 5. General References
 - Dosovitskiy, A., et al. (2021). [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929v2). *arXiv preprint arXiv:2010.11929*.
 - Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
 - He, K., et al. (2016). [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385v1). *arXiv preprint arXiv:1512.03385v1*.
@@ -59,9 +59,9 @@
 * [HARK-OPENCV](https://hark.jp/packages/opencv/).
 
 
-### 6. Examples
+### 6. Jupyter Notebook Examples
 
-Read and execute in Google Colab the next [Jupyter Notebook example](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_CV.ipynb).
+Read and execute the next [Jupyter Notebook example](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_CV.ipynb) in Google Colab.
 
 This workshop will introduce participants to the core concepts of Computer Vision, the various tasks it involves, and how Hugging Face Transformers can be effectively utilized to advance these tasks.
 
