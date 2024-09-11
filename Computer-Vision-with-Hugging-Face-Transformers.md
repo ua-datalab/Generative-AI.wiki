@@ -46,8 +46,9 @@
   - [Hugging Face Vision Documentation](https://huggingface.co/docs/transformers/model_doc/vit) – Information on using Vision Transformers with Hugging Face.
   - [OpenCV Documentation](https://docs.opencv.org/) – Extensive documentation on the popular OpenCV library for computer vision.
 - **Tutorials and Blogs:**
+  - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI  
   - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
-  - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI
+  - [Overview of Vision Language Models](https://aman.ai/primers/ai/VLM/). Aman.AI. 
 
 ### 5. General References
 - Dosovitskiy, A., et al. (2021). [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929v2). *arXiv preprint arXiv:2010.11929*.
