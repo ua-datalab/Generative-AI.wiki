@@ -47,6 +47,7 @@
   - [OpenCV Documentation](https://docs.opencv.org/) – Extensive documentation on the popular OpenCV library for computer vision.
 - **Tutorials and Blogs:**
   - [Deep Learning for Computer Vision](https://www.run.ai/guides/deep-learning-for-computer-vision). Run.AI  
+  - [Deep Learning For Computer Vision: Essential Models and Practical Real-World Applications](https://opencv.org/blog/deep-learning-with-computer-vision/). Farooq Alvi. OpenCV.
   - [Hugging Face Blog - Computer Vision](https://huggingface.co/blog?tag=cv) – Articles on the latest advancements in CV with Transformers.
   - [Overview of Vision Language Models](https://aman.ai/primers/ai/VLM/). Aman.AI. 
 
