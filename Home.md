@@ -100,7 +100,6 @@ Here you will find a collection for learning resources on Generative AI, Large L
 * [Use of ChatGPT or other LLM in Data Science](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Use-of-ChatGPT-or-LLM-in-Data-Science)
 -->
 
-***
 
 ## General References
 
@@ -123,7 +122,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 Created: 06/10/2024 (C. Lizárraga)
 
-Updated: 08/22/2024 (C. Lizárraga)
+Updated: 09/11/2024 (C. Lizárraga)
 
 [Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
