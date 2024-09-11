@@ -106,6 +106,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 * [A LLM Reading List](https://github.com/evanmiller/LLM-Reading-List). Evan Miller. Github. 2023.
 * [Chatbot Arena Leaderboard: LLMs ratings & performance](https://chat.lmsys.org/?leaderboard). LMSYS. 
+* [Deep Learning Wizard - Language Models](https://www.deeplearningwizard.com/language_model/intro/). Ritchie Ng.
 * [GPT-4 Technical Report](https://arxiv.org/abs/2303.08774v3). OpenAI. Mar 27, 2023. 
 * [HuggingFace Arxiv Daily Papers](https://huggingface.co/papers). A Khalik.
 * [HuggingFace Models](https://huggingface.co/models). 
