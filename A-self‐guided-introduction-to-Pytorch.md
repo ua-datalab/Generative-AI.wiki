@@ -1,5 +1,10 @@
 ### Self-Guided Introductory Session on PyTorch
 
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/PyTorch_logo_black.svg/640px-PyTorch_logo_black.svg.png" width=640>
+
+***
+
 **1. Advantages of Using PyTorch for Deep Learning Tasks:**
 - **Dynamic Computational Graphs:** PyTorch uses dynamic computation graphs, allowing for flexibility in model building and debugging.
 - **Pythonic Nature:** PyTorch integrates seamlessly with Python, making it easy to learn and use, especially for those familiar with Python.
@@ -114,13 +119,15 @@ model_loaded.to(device)
   - [Official PyTorch Documentation](https://pytorch.org/docs/stable/index.html) – The primary resource for all things PyTorch.
   - [PyTorch Tutorials](https://pytorch.org/tutorials/) – A variety of tutorials ranging from beginner to advanced topics.
 - **Tutorials and Blogs:**
+  - [Primers: PyTorch](https://aman.ai/primers/pytorch/). Aman.AI.
   - [PyTorch Blog](https://pytorch.org/blog/) – Updates, tutorials, and case studies related to PyTorch.
   - [Towards Data Science](https://towardsdatascience.com/) – Numerous articles and tutorials on PyTorch and deep learning.
 
-**4. Factual References:**
+**4. General References:**
 - Paszke, A., et al. (2019). PyTorch: An Imperative Style, High-Performance Deep Learning Library. *NeurIPS*.
 - He, K., et al. (2016). Deep Residual Learning for Image Recognition. *Proceedings of the IEEE conference on computer vision and pattern recognition (CVPR)*.
-- Goodfellow, I., et al. (2016). Deep Learning. *MIT Press*.
+- Zhang, Aston and Lipton, Zachary C. and Li, Mu and Smola, Alexander J., et al. (2023). [Dive into Deep Learning](https://d2l.ai/index.html). *Cambridge University Press*.
+- Goodfellow, I., et al. (2016). [Deep Learning](https://www.deeplearningbook.org/). *MIT Press*.
 
 
 ***
