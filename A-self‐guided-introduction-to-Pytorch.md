@@ -118,6 +118,7 @@ model_loaded.to(device)
 - **Documentation:**
   - [Official PyTorch Documentation](https://pytorch.org/docs/stable/index.html) – The primary resource for all things PyTorch.
   - [PyTorch Tutorials](https://pytorch.org/tutorials/) – A variety of tutorials ranging from beginner to advanced topics.
+  - [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)
 - **Tutorials and Blogs:**
   - [Primers: PyTorch](https://aman.ai/primers/pytorch/). Aman.AI.
   - [Deep Learning with PyTorch: A 60 Minute Blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html). PyTorch. 
