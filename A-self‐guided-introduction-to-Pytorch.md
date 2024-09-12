@@ -108,9 +108,9 @@ model_loaded.to(device)
 
 **3. PyTorch Learning Resources:**
 - **Books:**
-  - "Deep Learning with PyTorch" by Eli Stevens, Luca Antiga, and Thomas Viehmann.
-  - "Programming PyTorch for Deep Learning" by Ian Pointer.
-  - "Machine Learning with PyTorch and Scikit-Learn" by Sebastian Raschka and Yuxi (Hayden) Liu.
+  - ["Deep Learning with PyTorch"](https://github.com/deep-learning-with-pytorch/dlwpt-code) by Eli Stevens, Luca Antiga, and Thomas Viehmann.
+  - ["Programming PyTorch for Deep Learning"](https://github.com/falloutdurham/beginners-pytorch-deep-learning) by Ian Pointer.
+  - ["Machine Learning with PyTorch and Scikit-Learn"](https://github.com/rasbt/machine-learning-book) by Sebastian Raschka and Yuxi (Hayden) Liu.
 - **Online Courses:**
   - [PyTorch: Deep Learning and Artificial Intelligence](https://www.udemy.com/course/pytorch-deep-learning/) – A comprehensive course on Udemy.
   - [Fast.ai's Practical Deep Learning for Coders](https://course.fast.ai/) – An in-depth course that uses PyTorch.
