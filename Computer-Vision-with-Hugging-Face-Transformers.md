@@ -7,7 +7,8 @@
 
 ***
 
-[**Please see this slide presentation**](https://docs.google.com/presentation/d/1SG5EqJ1Yi7nd5vIWijPnRBwPe5Yi1yiUyqy77poYk1s/edit?usp=sharing)
+>[!tip]
+> :computer: [**Please see this slide presentation**](https://docs.google.com/presentation/d/1SG5EqJ1Yi7nd5vIWijPnRBwPe5Yi1yiUyqy77poYk1s/edit?usp=sharing)
 
 ***
 
@@ -67,7 +68,8 @@
 
 ### 6. Jupyter Notebook Examples
 
-Read and execute the next [Jupyter Notebook example](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_CV.ipynb) in Google Colab.
+> [!note]
+> Read and execute the next [**Jupyter Notebook example**](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_CV.ipynb) in Google Colab.
 
 This workshop will introduce participants to the core concepts of Computer Vision, the various tasks it involves, and how Hugging Face Transformers can be effectively utilized to advance these tasks.
 
