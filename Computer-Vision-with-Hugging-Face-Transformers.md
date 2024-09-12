@@ -7,6 +7,10 @@
 
 ***
 
+[**Please see this slide presentation**](https://docs.google.com/presentation/d/1SG5EqJ1Yi7nd5vIWijPnRBwPe5Yi1yiUyqy77poYk1s/edit?usp=sharing)
+
+***
+
 ### 1. Introduction to Computer Vision
 
 [Computer Vision (CV)](https://en.wikipedia.org/wiki/Computer_vision) is a field of artificial intelligence that enables machines to interpret and make decisions based on visual data, such as images and videos. The goal is to simulate the way humans see and understand the world. CV powers applications like [facial recognition](https://en.wikipedia.org/wiki/Facial_recognition_system), [object detection](https://en.wikipedia.org/wiki/Object_detection), and image classification.
