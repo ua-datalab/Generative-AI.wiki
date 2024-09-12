@@ -116,7 +116,7 @@ def preprocess_image(image):
 
 
 Created: 08/16/2024 (C. Lizárraga); 
-Last update: 08/16/2024 (C. Lizárraga)
+Last update: 09/12/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
