@@ -1,14 +1,19 @@
 
-### Overview of Multimodal LLM and Hugging Face Transformers 
+## Overview of Multimodal LLM and Hugging Face Transformers 
 
 <img src="https://images.unsplash.com/photo-1692606526493-1001fff5afcc?q=80&w=1931&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
 
 ***
 
-**1. Introduction to Multimodal LLM:**
+> [!tip]
+> Please see this slide presentation
+
+***
+
+### 1. Introduction to Multimodal LLM:**
 Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) are advanced AI systems capable of processing and generating content across multiple data modalities, such as text, images, audio, and video. These models are designed to understand and generate complex interactions between different types of data, enabling tasks that require a combination of these modalities, such as generating descriptive text from an image or answering questions based on both text and images.
 
-**2. Main Multimodal LLM Tasks:**
+### 2. Main Multimodal LLM Tasks:**
 - [**Image Captioning:**](https://en.wikipedia.org/wiki/Natural_language_generation#Image_captioning) Automatically generating descriptive text for an image.
 - [**Visual Question Answering (VQA):**](https://en.wikipedia.org/wiki/Question_answering) Answering questions about an image based on its content.
 - [**Text-to-Image Generation:**](https://en.wikipedia.org/wiki/Text-to-image_model) Creating images from text descriptions (e.g., using models like DALL-E).
@@ -18,7 +23,7 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 - [**Cross-Modal Retrieval:**](https://en.wikipedia.org/wiki/Crossmodal) Retrieving relevant data (e.g., images) based on a query in a different modality (e.g., text).
 - [**Multimodal Sentiment Analysis:**](https://en.wikipedia.org/wiki/Multimodal_sentiment_analysis) Determining sentiment by analyzing both text and visual elements together.
 
-**3. Advantages of Hugging Face Transformers for Multimodal LLM Tasks:**
+### 3. Advantages of Hugging Face Transformers for Multimodal LLM Tasks:**
 - **Versatility:** Hugging Face provides models that can handle multiple modalities, enabling the development of complex applications like VQA or image captioning with minimal setup.
 - **Pre-trained Multimodal Models:** Access to state-of-the-art pre-trained models like CLIP, DALL-E, and others that can be fine-tuned for specific multimodal tasks, saving time and computational resources.
 - **Unified API:** A consistent and user-friendly API that allows for easy integration of multimodal tasks, making it simpler to build and deploy multimodal applications.
@@ -26,7 +31,7 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 - **Cross-Modal Interoperability:** Models that seamlessly integrate text, images, and other data types, enabling innovative applications that require understanding multiple data types together.
 - **Rapid Prototyping:** The ability to quickly prototype multimodal applications by leveraging pre-built models and pipelines.
 
-**4. Learning Resources:**
+### 4. Learning Resources:**
 - **Books:**
   - ["Deep Learning for Computer Vision"](https://www.google.com/books/edition/Deep_Learning_for_Computer_Vision/6tRJDwAAQBAJ?hl=en&gbpv=0) by Rajalingappaa Shanmugamani (covers some multimodal aspects).
   - ["Speech and Language Processing"](https://web.stanford.edu/~jurafsky/slp3/) by Daniel Jurafsky and James H. Martin (includes multimodal LLM aspects) ([PDF](https://web.stanford.edu/~jurafsky/slp3/ed3book.pdf)).
@@ -42,10 +47,15 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
   - [Hugging Face Blog](https://huggingface.co/blog) – Updates and tutorials on multimodal models and applications.
   - [Papers with Code](https://paperswithcode.com/) – Latest research and code implementations in multimodal learning.
 
-**5. Factual References:**
-- Radford, A., et al. (2021). Learning Transferable Visual Models From Natural Language Supervision. *arXiv preprint arXiv:2103.00020*.
-- Ramesh, A., et al. (2021). Zero-Shot Text-to-Image Generation. *arXiv preprint arXiv:2102.12092*.
-- Tsai, Y.-H. H., et al. (2019). Multimodal Transformer for Unaligned Multimodal Language Sequences. *Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics*.
+### 5. References:**
+- Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
+- Ramesh, A., et al. (2021). [Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092v2). *arXiv preprint arXiv:2102.12092*.
+- Tsai, Y.-H. H., et al. (2019). [Multimodal Transformer for Unaligned Multimodal Language Sequences](https://arxiv.org/abs/1906.00295v1). *arXiv preprint arXiv:1906.00295v1*.
+
+### 6.- Jupyter Notebook Examples
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_Multi_Modal.ipynb) in Google Colab.
 
 This workshop will introduce participants to the foundational concepts of multimodal LLMs, the tasks they enable, and how Hugging Face Transformers can be harnessed to build powerful multimodal applications.
 
@@ -96,7 +106,7 @@ tokenized_datasets = dataset.map(preprocess_function, batched=True)
 
 
 Created: 08/16/2024 (C. Lizárraga); 
-Last update: 08/16/2024 (C. Lizárraga)
+Last update: 09/14/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
