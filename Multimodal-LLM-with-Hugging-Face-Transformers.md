@@ -51,6 +51,16 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 - Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
 - Ramesh, A., et al. (2021). [Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092v2). *arXiv preprint arXiv:2102.12092*.
 - Tsai, Y.-H. H., et al. (2019). [Multimodal Transformer for Unaligned Multimodal Language Sequences](https://arxiv.org/abs/1906.00295v1). *arXiv preprint arXiv:1906.00295v1*.
+- [deepmind/multimodal-perceiver](https://huggingface.co/deepmind/multimodal-perceiver). Hugging Face.
+- [Multimodal Challenge](https://aman.ai/multimodal/multimodal-challenges/). Aman.AI.
+- [Multimodal Deep Learning](https://paperswithcode.com/task/multimodal-deep-learning). Papers with Code. 
+- [Multimodal Emotion Recognition](https://paperswithcode.com/task/multimodal-emotion-recognition). Papers with Code.
+- [Multimodal Sentiment Analysis](https://paperswithcode.com/task/multimodal-sentiment-analysis). Papers with Code.
+- [Vision Language Models](https://aman.ai/primers/ai/vision-language-models/). Aman.AI.
+- [Visual Question Answering (VQA)](https://paperswithcode.com/task/visual-question-answering). Papers with Code. 
+
+***
+
 
 ### 6.- Jupyter Notebook Examples
 
@@ -94,13 +104,6 @@ tokenized_datasets = dataset.map(preprocess_function, batched=True)
 
 # Activity: Experiment with different multimodal tasks, such as image captioning or visual question answering.
 ```
-
-***
-
-## References for Multimodal Transformers
-
-* [deepmind/multimodal-perceiver](https://huggingface.co/deepmind/multimodal-perceiver). Hugging Face.
-* [Visual Question Answering (VQA)](https://paperswithcode.com/task/visual-question-answering). Papers with Code. 
 
 ***
 
