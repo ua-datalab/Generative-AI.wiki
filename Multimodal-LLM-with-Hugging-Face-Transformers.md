@@ -6,7 +6,7 @@
 ***
 
 > [!tip]
-> Please see this slide presentation
+> Please see [**this slide presentation**](https://docs.google.com/presentation/d/1OzlasiY5ZhwfruZn58Kgnslgfy6C1BkGBMNqXjr3O44/edit?usp=sharing)
 
 ***
 
