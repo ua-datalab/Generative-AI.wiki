@@ -68,6 +68,13 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_Multi_Modal.ipynb) in Google Colab.
 
+You will need to upload the following test files for running the examples notebook in your Colab session:
+1. [`test.jpeg`](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/test.jpeg)
+2. [`harvard.wav`](https://github.com/ua-datalab/Generative-AI/raw/refs/heads/main/Notebooks/harvard.wav)
+3. [`twister.wav`](https://github.com/ua-datalab/Generative-AI/raw/refs/heads/main/Notebooks/twister.wav)
+4. [`sample.m4a`](https://github.com/ua-datalab/Generative-AI/raw/refs/heads/main/Notebooks/sample.m4a)
+
+
 This workshop will introduce participants to the foundational concepts of multimodal LLMs, the tasks they enable, and how Hugging Face Transformers can be harnessed to build powerful multimodal applications.
 
 ***
