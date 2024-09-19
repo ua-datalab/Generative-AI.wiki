@@ -63,12 +63,12 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 ***
 
 
-### 6.- Jupyter Notebook Examples
+### 6.- Jupyter Notebook Example
 
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/HuggingFace_Multi_Modal.ipynb) in Google Colab.
 
-You will need to upload the following test files for running the examples notebook in your Colab session:
+You will need to upload the following test files for running the examples in the notebook in your Colab session:
 1. [`test.jpeg`](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/test.jpeg)
 2. [`harvard.wav`](https://github.com/ua-datalab/Generative-AI/raw/refs/heads/main/Notebooks/harvard.wav)
 3. [`twister.wav`](https://github.com/ua-datalab/Generative-AI/raw/refs/heads/main/Notebooks/twister.wav)
