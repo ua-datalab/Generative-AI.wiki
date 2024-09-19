@@ -51,6 +51,7 @@ Multimodal [Large Language Models (LLMs)](https://en.wikipedia.org/wiki/Large_la
 - Radford, A., et al. (2021). [Learning Transferable Visual Models From Natural Language Supervision](https://arxiv.org/abs/2103.00020v1). *arXiv preprint arXiv:2103.00020*.
 - Ramesh, A., et al. (2021). [Zero-Shot Text-to-Image Generation](https://arxiv.org/abs/2102.12092v2). *arXiv preprint arXiv:2102.12092*.
 - Tsai, Y.-H. H., et al. (2019). [Multimodal Transformer for Unaligned Multimodal Language Sequences](https://arxiv.org/abs/1906.00295v1). *arXiv preprint arXiv:1906.00295v1*.
+- [Awesome Multimodal Large Language Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models). [BradyFU](https://github.com/BradyFU).
 - [deepmind/multimodal-perceiver](https://huggingface.co/deepmind/multimodal-perceiver). Hugging Face.
 - [Multimodal Challenge](https://aman.ai/multimodal/multimodal-challenges/). Aman.AI.
 - [Multimodal Deep Learning](https://paperswithcode.com/task/multimodal-deep-learning). Papers with Code. 
@@ -109,7 +110,7 @@ tokenized_datasets = dataset.map(preprocess_function, batched=True)
 
 
 Created: 08/16/2024 (C. Lizárraga); 
-Last update: 09/14/2024 (C. Lizárraga)
+Last update: 09/18/2024 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
