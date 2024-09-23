@@ -1,30 +1,34 @@
-## Running LLMs locally: Ollama
+## An Overview of Running LLMs locally using Ollama
 
-<img src="https://ollama.com/public/ollama.png" height=200>
+<img src="https://images.unsplash.com/photo-1664448288134-669f14c3ebbb?q=80&w=1780&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+(Image credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com.)
 
 ***
 
 > [Tip!]
-
 > Please see [**this slide presentation**]()
 
 ***
 
-### What is Ollama?
+<img src="https://ollama.com/public/ollama.png" height=100>
+
+
+### 1. What is Ollama?
 
 [**Ollama**](https://ollama.com/) is a powerful open-source software that allows you to run [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) locally on your hardware. This means you can enjoy the capabilities of advanced AI models without relying on cloud-based services.
 
-### Key features of Ollama
+### 2. Key features of Ollama
 
 Ollama allows you to fully control and [customize your language model setup](https://github.com/ollama/ollama#customize-a-model), [supports various models](https://ollama.com/library), [runs efficiently on different hardware](https://github.com/ollama/ollama#ollama), and is easy to use for everyone.
 
-### Benefits of Using Ollama for Local LLMs
+### 3. Benefits of Using Ollama for Local LLMs
 
 Running LLMs with Ollama keeps your data private, saves money, gives you full control to customize, and allows you to work offline without needing the internet.
 
-### Ollama Models
+### 4. Ollama Models Library
 
-Ollama provides a large [group of LLM versions](https://ollama.com/library) for different purposes. We will mention a few of them. Please feel free to explore more in detail.
+Ollama's library provides a [large group of versions of different LLM families](https://ollama.com/library) for different purposes. We will mention a few of them. Please feel free to explore more in detail.
 
 |  LLM Model | Model Version | Developer | 
 | :--: | :--: | :--: | 
@@ -40,8 +44,16 @@ Ollama provides a large [group of LLM versions](https://ollama.com/library) for 
 | [openchat](https://huggingface.co/openchat) | [openchat](https://ollama.com/library/openchat) | [OpenChat](https://github.com/imoneoi/openchat#openchat-advancing-open-source-language-models-with-mixed-quality-data) |  
 | []() | []() | []() |  
 
+### 4. Ollama Learning Resources
+
 ***
 
+### 6.- Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Running%20LLM%20locally%20-%20Ollama.ipynb) locally.
+
+***
 
 Created: 09/20/2024 (C. Lizárraga); 
 Last update: 09/25/2024 (C. Lizárraga)
