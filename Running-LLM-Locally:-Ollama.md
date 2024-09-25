@@ -42,9 +42,27 @@ Ollama's library provides a [large group of versions of different LLM families](
 | [deepseek](https://huggingface.co/deepseek-ai) | [deepseek-coder-v2](https://ollama.com/library/deepseek-coder-v2) | [DeepSeek](https://www.deepseek.com/) |  
 | [llava](https://huggingface.co/llava-hf) | [llava](https://ollama.com/library/llava) | [llava](https://llava-vl.github.io/) |  
 | [openchat](https://huggingface.co/openchat) | [openchat](https://ollama.com/library/openchat) | [OpenChat](https://github.com/imoneoi/openchat#openchat-advancing-open-source-language-models-with-mixed-quality-data) |  
-| []() | []() | []() |  
 
-### 4. Ollama Learning Resources
+### 4. Installing Ollama 
+
+There are at least 2 ways to install Ollama. 
+* One is to [download it from the Ollama site](https://ollama.com/download). The site will recognize your operating system MacOS, Windows, or Linux, plus showing the minimal requirements for OS versions. 
+* The second method is to do a manual installation for Linux systems (HPC, CyVerse, other).
+
+We will do a manual installation to show the process, that works for Linux and MacOS. 
+
+1. To download the installation script, the [curl](https://curl.se/docs/manpage.html) command needs to be installed.
+1.a Linux systems:
+```
+mkdir ~/Ollama
+cd ~/Ollama
+curl -L https://ollama.com/download/ollama-linux-amd64.tgz -o ollama-linux-amd64.tgz
+```
+then extract the `tar` file 
+```
+sudo tar -C ~/Ollama -xzf ollama-linux-amd64.tgz
+```
+
 
 ***
 
