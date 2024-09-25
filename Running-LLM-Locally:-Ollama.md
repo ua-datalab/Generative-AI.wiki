@@ -24,7 +24,9 @@ Ollama allows you to fully control and [customize your language model setup](htt
 
 ### 3. Benefits of Using Ollama for Local LLMs
 
-Running LLMs with Ollama keeps your data private, saves money, gives you full control to customize, and allows you to work offline without needing the internet.
+* Keeping your _data private_ is easier when you run a language model on your computer, as it prevents sensitive information from being sent to outside servers.
+* You can access the model anytime, _even without the internet_, which helps maintain your workflow whether in the office or on the go.
+* Using a local model can save money since you _avoid subscription fees_ for cloud services, and it also provides quicker responses since everything is processed on your device.
 
 ### 4. Ollama Models Library
 
@@ -32,7 +34,7 @@ Ollama's library provides a [large group of versions of different LLM families](
 
 |  LLM Model | Model Version | Developer | 
 | :--: | :--: | :--: | 
-|  [llama](https://huggingface.co/meta-llama) | [llama3.1](https://ollama.com/library/llama3.1) | [Meta AI](https://en.wikipedia.org/wiki/Meta_AI) |  
+|  [llama](https://huggingface.co/meta-llama) | [llama3.2](https://ollama.com/library/llama3.2) | [Meta AI](https://en.wikipedia.org/wiki/Meta_AI) |  
 | [Gemini/gemma](https://huggingface.co/google) | [gemma2](https://ollama.com/library/gemma2) | [Google DeepMind](https://en.wikipedia.org/wiki/Google_DeepMind) | 
 | [qwen](https://huggingface.co/Qwen) | [qwen2.5](https://ollama.com/library/qwen2.5) | [Alibaba Group](https://en.wikipedia.org/wiki/Alibaba_Group) |  
 | [phi](https://huggingface.co/microsoft) | [phi3.5](https://ollama.com/library/phi3.5) | [Microsoft Research](https://www.microsoft.com/en-us/research/) |  
@@ -63,6 +65,68 @@ then extract the `tar` file
 sudo tar -C ~/Ollama -xzf ollama-linux-amd64.tgz
 ```
 
+### 5. Running Ollama from a terminal (Command Line Interface)
+
+Once you have installed `ollama`, you need to initialize the server with some of the [available models](https://ollama.com/library):
+```
+ollama run llama3.1
+```
+and once it is running, you will note a change in the prompt, indicating that the LLM is ready for input.
+
+You can enter your question at the `ollama` prompt or use the separator `"""` to begin and close a multi-line message.
+
+#### Ollama commands
+
+`ollama` comes with a set of options
+
+| Command | Description |
+| :-- | :-- |
+| serve   |    Start `ollama` |
+| create  |    Create a model from a Modelfile |
+|  show   |     Show information for a model |
+|  run    |    Run a model |
+|  stop   |    Stop a running model |
+|  pull   |     Pull a model from a registry |
+|  push   |    Push a model to a registry |
+|  list    |    List models |
+|  ps       |   List running models |
+| cp      |    Copy a model |
+| rm    |      Remove a model |
+|  help   |     Help about any command |
+
+Flags:
+  `-h`, `--help`      help for `ollama`
+  `-v`, `--version`   Show version information
+
+#### Help commands
+
+Once `ollama` is running, the  program has a set of available commands
+
+| Command | Description |
+| :-- | :-- |
+| /?, /help    | The help command |
+| /set    |         Set session variables |
+| /show   |       Show model information |
+| /load <model>  | Load a session or model |
+|  /save <model> | Save your current session |
+| /clear    |      Clear session context |
+|  /bye      |      Exit |
+| /? shortcuts  |  Help for keyboard shortcuts |
+
+#### Managing and cleaning downloaded LLM models
+
+Every time you run a new LLM model with `ollama`, you download a model image, which can eat your disk space.
+
+To list which LLM models you have downloaded, you can enter
+```
+ollama list
+```
+To remove unwanted LLM models you can enter
+```
+ollama rm <model name>
+```
+
+
 
 ***
 
@@ -70,6 +134,9 @@ sudo tar -C ~/Ollama -xzf ollama-linux-amd64.tgz
 
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Running%20LLM%20locally%20-%20Ollama.ipynb) locally.
+
+
+
 
 ***
 
