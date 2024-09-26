@@ -179,6 +179,31 @@ To remove unwanted LLM models you can enter
 ollama rm <model name>
 ```
 
+#### Installing a LLM GUI based on Langchain and Gradio.
+
+There has been a collection of examples where you can install Ollama and add a GUI to interact with the model.
+You can check for example this [ollama-chatbot-gradio](https://github.com/mirec84/ollama-chatbot-gradio/).
+
+Let's try this. We can work from the `~/Ollama` directory.
+
+Download 2 files `requirements.txt` and `gradio_app_v1.py`. Install the `requirements.txt` using `pip3`.
+```
+pip3 install requirements.txt
+```
+It will install all the required packages to your local system (Langchain, Gradio).
+
+Next edit the Python code file `gradio_app_v1.py`, defining which model you want to use. Here we will use `ollama3.2`.
+
+Run the Python code
+```
+python3 gradio_app_v1.py
+```
+A new web browser tab will open, and then you interact with the LLM through the new graphic interface. To stop the interface, hit `Ctrl-C` in the terminal window where you launched your Web GUI.
+
+
+
+
+
 ### 6. References
 
 * [Ollama GitHub Repository](https://github.com/ollama/ollama)
