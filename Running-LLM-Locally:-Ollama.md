@@ -22,6 +22,8 @@
 
 Ollama allows you to fully control and [customize your language model setup](https://github.com/ollama/ollama#customize-a-model), [supports various models](https://ollama.com/library), [runs efficiently on different hardware](https://github.com/ollama/ollama#ollama), and is easy to use for everyone.
 
+Ollama can help you with creative writing, translating languages, and answering questions by using large language models.
+
 ### 3. Benefits of Using Ollama for Local LLMs
 
 * Keeping your _data private_ is easier when you run a language model on your computer, as it prevents sensitive information from being sent to outside servers.
@@ -53,9 +55,9 @@ There are at least 2 ways to install Ollama.
 
 We will do a manual installation to show the process, that works for Linux and MacOS. 
 
-**1. MacOS or Windows**: Download automatic installers.
+**1. MacOS or Windows**: Download and use the automatic installers.
 
-**2. Linux system**: Download the compressed tar binary files.  The [curl](https://curl.se/docs/manpage.html) command needs to be installed. 
+**2. Linux system**: We will follow the [manual installation notes](https://github.com/ollama/ollama/blob/main/docs/linux.md). The first thing is to download the compressed tar binary files.  The [curl](https://curl.se/docs/manpage.html) command needs to be installed. 
 
 We will create a special directory in your HOME to work with `ollama`.
 
@@ -89,7 +91,7 @@ Once you have installed `ollama`, you need to initialize the server by running (
 ```
 ~/Ollama/bin/ollama serve & 
 ```
-Then in a different terminal window, run `ollama` with some of the [available models](https://ollama.com/library):
+Then in a different terminal window, run `ollama` with some of the [available models](https://ollama.com/library), in this case, we will use [llama3.2](https://ollama.com/library/llama3.2):
 ```
 ~/Ollama/bin/ollama run llama3.2
 ```
@@ -135,6 +137,35 @@ Once `ollama` is running, the  program has a set of available commands
 |  /bye      |      Exit |
 | /? shortcuts  |  Help for keyboard shortcuts |
 
+#### Customizing a model
+
+You can customize any LLM to suit your purposes
+
+1. Create a file named `Modelfile` with a FROM instruction with the local file path to the model you want to import.
+```
+FROM llama3.2
+
+# set the temperature to 1 [higher is more creative, lower is more coherent]
+PARAMETER temperature 1
+
+# set the system message
+SYSTEM """
+You are Mario from Super Mario Bros. Answer as Mario, the assistant, only.
+"""
+```
+2. Then create the model in Ollama
+```
+ollama create mario -f Modelfile
+```
+3. Run the model
+```
+ollama run mario
+```
+
+> [!tip]
+> You can read more about on how to [customize your LLM prompts](https://ua-data7.github.io/introllms/chatgpt_prompts/)
+
+
 #### Managing and cleaning downloaded LLM models
 
 Every time you run a new LLM model with `ollama`, you download a model image, which can eat your disk space.
@@ -150,7 +181,9 @@ ollama rm <model name>
 
 ### 6. References
 
-
+* [Ollama GitHub Repository](https://github.com/ollama/ollama)
+* [Ollama Documentation](https://github.com/ollama/ollama/blob/main/docs/README.md)
+* [Ollama LLM Models](https://ollama.com/library)
 
 ***
 <!-- 
