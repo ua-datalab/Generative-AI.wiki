@@ -193,8 +193,11 @@ pip3 install requirements.txt
 It will install all the required packages to your local system (Langchain, Gradio).
 
 Next edit the Python code file `gradio_app_v1.py`, defining which model you want to use. Here we will use `ollama3.2`.
+```
+ollama pull llama3.2
+```
 
-Run the Python code
+Execute the Python script code
 ```
 python3 gradio_app_v1.py
 ```
