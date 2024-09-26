@@ -213,7 +213,7 @@ A new web browser tab will open, and then you interact with the LLM through the 
 * [Ollama Documentation](https://github.com/ollama/ollama/blob/main/docs/README.md)
 * [Ollama LLM Models](https://ollama.com/library)
 
-***
+
 <!-- 
 
 ### 6.- Jupyter Notebook Example
