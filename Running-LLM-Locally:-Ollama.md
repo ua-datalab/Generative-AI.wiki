@@ -6,7 +6,7 @@
 
 ***
 
-> [Tip!]
+> [!tip]
 > Please see [**this slide presentation**]()
 
 ***
@@ -53,23 +53,45 @@ There are at least 2 ways to install Ollama.
 
 We will do a manual installation to show the process, that works for Linux and MacOS. 
 
-1. To download the installation script, the [curl](https://curl.se/docs/manpage.html) command needs to be installed.
-1.a Linux systems:
+**1. MacOS or Windows**: Download automatic installers.
+
+**2. Linux system**: Download the compressed tar binary files.  The [curl](https://curl.se/docs/manpage.html) command needs to be installed. 
+
+We will create a special directory in your HOME to work with `ollama`.
+
 ```
 mkdir ~/Ollama
 cd ~/Ollama
 curl -L https://ollama.com/download/ollama-linux-amd64.tgz -o ollama-linux-amd64.tgz
 ```
-then extract the `tar` file 
+then extract the compressed tar file 
 ```
-sudo tar -C ~/Ollama -xzf ollama-linux-amd64.tgz
+tar -C ~/Ollama -xzf ollama-linux-amd64.tgz
 ```
+All the programs will be installed in the `~/Ollama` directory.
 
-### 5. Running Ollama from a terminal (Command Line Interface)
+### 5. Running Ollama from a terminal (CLI - Command Line Interface)
 
-Once you have installed `ollama`, you need to initialize the server with some of the [available models](https://ollama.com/library):
+> [!TIP]
+> When working in HPC, it is useful to take advantage of the [tmux command](https://tmuxcheatsheet.com/) for CLI management.
+>  
+> A bare minimum `tmux` commands 
+> 
+>  | Command | Description |
+>  | :-- | :-- |
+>  | `tmux new -s s1 -n l1` | Creates a new terminal session `s1` with label `l1` |
+>  | `Ctrl + b "` | splits the current `tmux` terminal in two |
+>  | `Ctrl + b down-arrow` | navigate to next window down|
+>  | `Ctrl + b up-arrow` | navigate to next window up |
+>  | `tmux kill-session -t s1` | Terminates the `tmux` session |
+
+Once you have installed `ollama`, you need to initialize the server by running (run in the background adding a trailing `&`) 
 ```
-ollama run llama3.1
+~/Ollama/bin/ollama serve & 
+```
+Then in a different terminal window, run `ollama` with some of the [available models](https://ollama.com/library):
+```
+~/Ollama/bin/ollama run llama3.2
 ```
 and once it is running, you will note a change in the prompt, indicating that the LLM is ready for input.
 
@@ -126,15 +148,19 @@ To remove unwanted LLM models you can enter
 ollama rm <model name>
 ```
 
+### 6. References
+
 
 
 ***
+<!-- 
 
 ### 6.- Jupyter Notebook Example
 
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Running%20LLM%20locally%20-%20Ollama.ipynb) locally.
 
+-->
 
 
 
