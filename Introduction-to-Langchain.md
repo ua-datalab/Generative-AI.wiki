@@ -72,22 +72,53 @@ Sentence Transformers:
 * Identifies similar meanings between sentences
 * Practical applications include search engines, which helps find relevant information based on user queries
 
-### 4. ### Examples
+### 4. Examples
 
 - **Question Answering:** Developing a chatbot capable of responding to user queries based on a specific document.
 - **Text Summarization:** Condensing lengthy articles or documents into concise summaries.
 - **Text Generation:** Producing creative content such as stories or poems.
 - **Custom Chains:** Integrating various modules to design unique, task-specific workflows.
 
-### 6. References
+### 5. References
 
 * [Langchain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
 * [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) 
 * [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) 
 
+### 6. Jupyter Notebook Example
+
+> [!Note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Langchain_Intro.ipynb) in Google Colab.
 
 ***
 
+
+```
+from langchain.llms import HuggingFaceInference
+from langchain.chains import LLMChain
+from langchain.prompts import PromptTemplate
+
+# Load the Llama 3.2 LLM from Hugging Face
+model_id = "decapoda-research/llama-32-bit-125M"
+hf_inference = HuggingFaceInference(model_id=model_id)
+
+# Create a prompt template
+prompt_template = """Summarize the following text:
+{text}"""
+prompt = PromptTemplate(template=prompt_template, input_variables=["text"])
+
+# Create an LLMChain to combine the prompt and LLM
+llm_chain = LLMChain(llm=hf_inference, prompt=prompt)
+
+# Provide the text to be summarized
+text = "The quick brown fox jumps over the lazy dog. This is a very short sentence."
+
+# Run the LLMChain to generate a summary
+summary = llm_chain.run(text)
+
+print(summary)
+
+```
 
 
 ***
