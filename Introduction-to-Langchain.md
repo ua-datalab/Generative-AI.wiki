@@ -18,7 +18,7 @@
 Let's break down what it is and how it works:
 
 #### What is LangChain?
-[LangChain](https://en.wikipedia.org/wiki/LangChain) is a Python library — a collection of pre-written code that simplifies complex tasks. It's designed to help developers work with LLMs, which are sophisticated computer programs capable of understanding and generating human-like text.
+[LangChain](https://en.wikipedia.org/wiki/LangChain) is a [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and [JavaScript](https://en.wikipedia.org/wiki/JavaScript) library — a collection of pre-written code that simplifies complex tasks. It's designed to help developers work with LLMs, which are capable of understanding and generating human-like text.
 
 #### Purpose of LangChain
 LangChain's primary goal is to streamline the process of creating LLM-powered applications. It acts as a bridge, connecting developers to the advanced capabilities of LLMs without requiring in-depth knowledge of their intricate workings.
@@ -41,8 +41,8 @@ LangChain is a tool that helps developers work with language models—computer p
 
 #### Advantages of LangChain
 
-1. **Efficiency:** LangChain simplifies working with large language models (LLMs). Developers can create applications faster, spending less time figuring out how to use the models. It's like following a well-written recipe instead of cooking without instructions.
-2. **Versatility:** LangChain supports various natural language processing (NLP) tasks. NLP is a field of computer science focused on how computers understand and work with human language. With LangChain, you can create chatbots, summarize texts, or even translate languages. This flexibility makes it valuable for diverse projects.
+1. **Efficiency:** LangChain simplifies working with [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model). Developers can create applications faster, spending less time figuring out how to use the models. It's like following a well-written recipe instead of cooking without instructions.
+2. **Versatility:** LangChain supports various [natural language processing (NLP)](https://en.wikipedia.org/wiki/Natural_language_processing) tasks. NLP is a field of computer science focused on how computers understand and work with human language. With LangChain, you can create chatbots, summarize texts, or even translate languages. This flexibility makes it valuable for diverse projects.
 3. **Community Support:** A growing community of developers uses LangChain and shares knowledge. This community offers help, resources, and tools, making it easier for new users to learn and use LangChain. It's like having a group of friends learning together and helping each other out.
 4. **Modularity:** LangChain's design allows users to customize it to their needs. Developers can modify parts of the tool to experiment and find what works best for their specific projects. It's similar to building with LEGO blocks—you can create different structures using the same pieces in various ways.
 
@@ -81,9 +81,12 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 
 ### 5. References
 
+* [LangChain Github Repository](https://github.com/langchain-ai/langchain)
 * [LangChain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
+* [What is LangChain?](https://www.ibm.com/topics/langchain).
 * [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) 
 * [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) 
+* [LangChain for LLM Application Development](https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/). DeepLearning.AI short-course.
 * [A Complete LangChain Guide](https://nanonets.com/blog/langchain/)
 * [LangChain Tutorial in Python - Crash Course](https://www.python-engineer.com/posts/langchain-crash-course/)
 
