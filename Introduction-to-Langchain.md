@@ -84,6 +84,9 @@ Sentence Transformers:
 * [Langchain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
 * [Hugging Face Transformers](https://huggingface.co/docs/transformers/en/index) 
 * [Sentence Transformers](https://github.com/UKPLab/sentence-transformers) 
+* [A Complete LangChain Guide](https://nanonets.com/blog/langchain/)
+* [LangChain Tutorial in Python - Crash Course](https://www.python-engineer.com/posts/langchain-crash-course/)
+
 
 ### 6. Jupyter Notebook Example
 
