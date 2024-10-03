@@ -58,7 +58,7 @@ In summary, LangChain offers significant benefits for working with language mode
 
 <!---
 
-### 3. Different Libraries for Text Processing
+### X. Different Libraries for Text Processing
 
 In the realm of computer science and artificial intelligence, numerous tools assist with text processing. Here are some libraries particularly useful for various text-related tasks:
 
@@ -88,11 +88,11 @@ Key points about these alternatives:
 * [Haystack](https://haystack.deepset.ai/): Provides robust data indexing and retrieval capabilities, often used for question-answering applications. 
 
 #### Agent development platforms: 
-[Auto-GPT](https://agpt.co/): Enables building autonomous AI agents that can execute complex tasks with self-directed prompts. 
+* [Auto-GPT](https://agpt.co/): Enables building autonomous AI agents that can execute complex tasks with self-directed prompts. 
 
 #### Specialized LLM tools: 
-[Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/): Focuses on knowledge graph integration and reasoning within LLM applications. 
-[Cohere](https://cohere.com/): Provides access to powerful text generation models with a user-friendly API
+* [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/): Focuses on knowledge graph integration and reasoning within LLM applications. 
+* [Cohere](https://cohere.com/): Provides access to powerful text generation models with a user-friendly API
 
 
 ### 4. References
