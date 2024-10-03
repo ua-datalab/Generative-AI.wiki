@@ -61,8 +61,15 @@ Chains comprise *links*—individual actions that developers string together to 
 
 In the LangChain framework, a link receives user input and passes it to LangChain libraries for processing. The framework also allows for link reordering, enabling the creation of diverse AI workflows.
 
+### 3. Core Components of LangChain
 
-### 3. Advantages and Disadvantages of LangChain
+- **LLM Interface**: LangChain simplifies the connection and use of various language models like GPT and Bard. Developers can access these models through straightforward API calls, eliminating the need for complex coding.
+- **Prompt Templates**: These pre-formatted structures for querying AI models can be reused across different applications. They ensure consistency in how questions are posed to the models.
+- **Agents**: Developers can design custom action sequences based on user input. These agents help determine the most appropriate response to a given query.
+- **Memory and Callbacks**: LangChain incorporates memory features to retain information from past interactions. It also enables developers to monitor events in their applications through callback functions, enhancing overall performance tracking.
+
+
+### 4. Advantages and Disadvantages of LangChain
 
 LangChain is a tool that helps developers work with language models—computer programs that understand and generate human language. Let's explore its advantages and disadvantages:
 
@@ -101,7 +108,7 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 * Practical applications include search engines, which helps find relevant information based on user queries
 -->
 
-### 4. Alternatives to LangChain
+### 5. Alternatives to LangChain
 
 Alternatives to LangChain for working with large language models, you can consider options like: [LlamaIndex](https://www.llamaindex.ai/), [Haystack](https://haystack.deepset.ai/), [Flowise](https://flowiseai.com/), [Auto-GPT](https://agpt.co/), [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/), [Cohere](https://cohere.com/) and various LLM APIs directly from providers like [OpenAI](https://platform.openai.com/docs/overview) (GPT-3), [Google AI](https://ai.google/), and [Meta AI](https://www.meta.ai/) (LLaMA), each offering different strengths for data integration, agent development, and specific use cases depending on your needs. 
 
@@ -119,7 +126,7 @@ Key points about these alternatives:
 * [Cohere](https://cohere.com/): Provides access to powerful text generation models with a user-friendly API
 
 
-### 5. References
+### 6. References
 
 * [LangChain Github Repository](https://github.com/langchain-ai/langchain)
 * [LangChain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
@@ -131,7 +138,7 @@ Key points about these alternatives:
 * [LangChain Tutorial in Python - Crash Course](https://www.python-engineer.com/posts/langchain-crash-course/)
 
 
-### 6. Jupyter Notebook Example
+### 7. Jupyter Notebook Example
 
 > [!Note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Langchain_Intro.ipynb) in Google Colab.
