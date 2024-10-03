@@ -34,6 +34,9 @@ LangChain simplifies several key tasks:
 *  [Summarization](https://en.wikipedia.org/wiki/Automatic_summarization): Condenses lengthy text while preserving core ideas—perfect for quickly grasping the essence of long articles.
 *  [Translation](https://en.wikipedia.org/wiki/Machine_translation): Converts text from one language to another, such as English to Spanish.
 *  [Question Answering](https://en.wikipedia.org/wiki/Question_answering): Responds to queries based on its knowledge base, functioning like an intelligent assistant.
+* [Data augmentation with LLMs](https://en.wikipedia.org/wiki/Data_augmentation): These models can generate synthetic data for machine learning, creating additional samples that mimic existing training data points.
+* [Virtual agents](https://en.wikipedia.org/wiki/Software_agent): When integrated with appropriate workflows, LangChain's Agent modules can employ an LLM to autonomously determine next steps and execute actions using robotic process automation (RPA)
+
 
 ### 2. Advantages and Disadvantages of LangChain
 
@@ -60,14 +63,14 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 
 [Hugging Face Transformers](https://huggingface.co/docs/transformers/index):
 *  A renowned library facilitating the use of transformer-based models
-*  Transformers: models capable of understanding and generating human language
+*  [Transformers](https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)): models capable of understanding and generating human language
 *  Analogous to an intelligent robot proficient in reading and writing
 *  Simplifies developers' use of these models without building from scratch
 * Example application: Creating a chatbot that comprehends user input
 
 [Sentence Transformers](https://www.sbert.net/):
 * A specialized library for assessing sentence similarity
-* Focuses on semantic similarity: determining if sentences share meaning despite different wording
+* Focuses on [semantic similarity](https://en.wikipedia.org/wiki/Semantic_similarity): determining if sentences share meaning despite different wording
 * Example: Comparing "The cat is on the mat" with "The feline is resting on the rug"
 * Identifies similar meanings between sentences
 * Practical applications include search engines, which helps find relevant information based on user queries
@@ -78,6 +81,7 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 - **Text Summarization:** Condensing lengthy articles or documents into concise summaries.
 - **Text Generation:** Producing creative content such as stories or poems.
 - **Custom Chains:** Integrating various modules to design unique, task-specific workflows.
+
 
 ### 5. References
 
@@ -105,7 +109,7 @@ from langchain.chains import LLMChain
 from langchain.prompts import PromptTemplate
 
 # Load the Llama 3.2 LLM from Hugging Face
-model_id = "decapoda-research/llama-32-bit-125M"
+model_id = "meta-llama/Llama-3.2-1B"
 hf_inference = HuggingFaceInference(model_id=model_id)
 
 # Create a prompt template
@@ -123,6 +127,31 @@ text = "The quick brown fox jumps over the lazy dog. This is a very short senten
 summary = llm_chain.run(text)
 
 print(summary)
+
+```
+***
+
+```
+from langchain.llms import OpenAI
+from langchain.chains import LLMChain
+from langchain.prompts import PromptTemplate
+
+# Create an LLM
+llm = OpenAI(temperature=0.7)
+
+# Create a prompt template
+prompt_template = """Use Wolfram Alpha to answer this question:
+{question}"""
+prompt = PromptTemplate(template=prompt_template, input_variables=["question"])
+
+# Create an LLM chain
+llm_chain = LLMChain(llm=llm, prompt=prompt, tools=[wolfram_alpha_tool])
+
+# Query the LLM chain
+query = "What is the capital of Australia?"
+response = llm_chain.run(query)
+
+print(response)
 
 ```
 
