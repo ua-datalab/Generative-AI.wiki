@@ -56,6 +56,7 @@ LangChain is a tool that helps developers work with language models—computer p
 
 In summary, LangChain offers significant benefits for working with language models, but users should be aware of its challenges.
 
+<!---
 
 ### 3. Different Libraries for Text Processing
 
@@ -74,8 +75,9 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 * Example: Comparing "The cat is on the mat" with "The feline is resting on the rug"
 * Identifies similar meanings between sentences
 * Practical applications include search engines, which helps find relevant information based on user queries
+-->
 
-### 4. Alternatives to LangChain
+### 3. Alternatives to LangChain
 
 Alternatives to LangChain for working with large language models, you can consider options like: [LlamaIndex](https://www.llamaindex.ai/), [Haystack](https://haystack.deepset.ai/), [Flowise](https://flowiseai.com/), [Auto-GPT](https://agpt.co/), [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/), [Cohere](https://cohere.com/) and various LLM APIs directly from providers like [OpenAI](https://platform.openai.com/docs/overview) (GPT-3), [Google AI](https://ai.google/), and [Meta AI](https://www.meta.ai/) (LLaMA), each offering different strengths for data integration, agent development, and specific use cases depending on your needs. 
 
@@ -93,7 +95,7 @@ Key points about these alternatives:
 [Cohere](https://cohere.com/): Provides access to powerful text generation models with a user-friendly API
 
 
-### 5. References
+### 4. References
 
 * [LangChain Github Repository](https://github.com/langchain-ai/langchain)
 * [LangChain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
@@ -105,7 +107,7 @@ Key points about these alternatives:
 * [LangChain Tutorial in Python - Crash Course](https://www.python-engineer.com/posts/langchain-crash-course/)
 
 
-### 6. Jupyter Notebook Example
+### 5. Jupyter Notebook Example
 
 > [!Note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Langchain_Intro.ipynb) in Google Colab.
