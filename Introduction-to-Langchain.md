@@ -37,8 +37,32 @@ LangChain simplifies several key tasks:
 * [Data augmentation with LLMs](https://en.wikipedia.org/wiki/Data_augmentation): These models can generate synthetic data for machine learning, creating additional samples that mimic existing training data points.
 * [Virtual agents](https://en.wikipedia.org/wiki/Software_agent): When integrated with appropriate workflows, LangChain's Agent modules can employ an LLM to autonomously determine next steps and execute actions using robotic process automation (RPA)
 
+### 2. How does LangChain work?
 
-### 2. Advantages and Disadvantages of LangChain
+LangChain enables developers to flexibly adapt language models to specific business contexts by defining steps to produce desired outcomes.
+
+#### Chains
+
+*Chains* form the cornerstone of LangChain, connecting various AI components to provide context-aware responses. A chain is a series of automated actions that process a user's query to generate the model's output. Developers can use chains for:
+
+- Connecting to diverse data sources
+- Generating original content
+- Translating across multiple languages
+- Answering user queries
+
+#### Links
+
+Chains comprise *links*—individual actions that developers string together to form a sequence. Links allow developers to break down complex tasks into smaller, manageable steps. Examples include:
+
+- Formatting user input
+- Sending queries to an LLM
+- Retrieving data from cloud storage
+- Translating between languages
+
+In the LangChain framework, a link receives user input and passes it to LangChain libraries for processing. The framework also allows for link reordering, enabling the creation of diverse AI workflows.
+
+
+### 3. Advantages and Disadvantages of LangChain
 
 LangChain is a tool that helps developers work with language models—computer programs that understand and generate human language. Let's explore its advantages and disadvantages:
 
@@ -77,7 +101,7 @@ In the realm of computer science and artificial intelligence, numerous tools ass
 * Practical applications include search engines, which helps find relevant information based on user queries
 -->
 
-### 3. Alternatives to LangChain
+### 4. Alternatives to LangChain
 
 Alternatives to LangChain for working with large language models, you can consider options like: [LlamaIndex](https://www.llamaindex.ai/), [Haystack](https://haystack.deepset.ai/), [Flowise](https://flowiseai.com/), [Auto-GPT](https://agpt.co/), [Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/), [Cohere](https://cohere.com/) and various LLM APIs directly from providers like [OpenAI](https://platform.openai.com/docs/overview) (GPT-3), [Google AI](https://ai.google/), and [Meta AI](https://www.meta.ai/) (LLaMA), each offering different strengths for data integration, agent development, and specific use cases depending on your needs. 
 
@@ -95,7 +119,7 @@ Key points about these alternatives:
 * [Cohere](https://cohere.com/): Provides access to powerful text generation models with a user-friendly API
 
 
-### 4. References
+### 5. References
 
 * [LangChain Github Repository](https://github.com/langchain-ai/langchain)
 * [LangChain Documentation](https://python.langchain.com/docs/integrations/document_loaders/readthedocs_documentation/) 
@@ -107,7 +131,7 @@ Key points about these alternatives:
 * [LangChain Tutorial in Python - Crash Course](https://www.python-engineer.com/posts/langchain-crash-course/)
 
 
-### 5. Jupyter Notebook Example
+### 6. Jupyter Notebook Example
 
 > [!Note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Langchain_Intro.ipynb) in Google Colab.
