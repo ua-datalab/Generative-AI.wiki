@@ -5,7 +5,7 @@
 (Credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com)
 ***
 > [!tip]
-> Please see [this slide presentation]() 
+> Please see [this slide presentation](https://docs.google.com/presentation/d/1FYaF4F3er4mvUO76J6l54bPgVILEkCBeuIBv6yMDNUI/edit?usp=sharing) 
 
 ***
 
