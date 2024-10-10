@@ -17,7 +17,7 @@
 
 #### What are Language Models?
 
-Language models are computer programs that understand and generate human language. They learn from large amounts of text data to predict the next word in a sentence. Think of them as smart assistants that can write or talk like a person.
+[Language models](https://en.wikipedia.org/wiki/Large_language_model) are computer programs that understand and generate human language. They learn from large amounts of text data to predict the next word in a sentence. Think of them as smart assistants that can write or talk like a person.
 
 #### What are Small Language Models (SLMs)?
 
@@ -25,7 +25,7 @@ Small Language Models, or SLMs, are smaller in size compared to larger models. T
 
 #### What is Phi-3?
 
-Phi-3 is a specific series of these small language models created by Microsoft. The name "Phi-3" indicates it is the third version in this series. Each version typically improves on the previous one, much like how a new smartphone model has better features than the last one.
+[Phi-3](https://azure.microsoft.com/en-us/products/phi/) is a specific series of these small language models created by Microsoft. The name "Phi-3" indicates it is the third version in this series. Each version typically improves on the previous one, much like how a new smartphone model has better features than the last one.
 
 #### Why are SLMs Important?
 
@@ -37,7 +37,7 @@ Phi-3 models are designed to provide impressive performance, meaning they unders
 * **Efficiency**. 
 Being more efficient means that Phi-3 can do its job faster and with less energy. This is important because it helps save costs and makes it easier to use in everyday applications. For instance, a small model can quickly generate text for a chatbot without slowing down the system.
 
-In summary, Phi-3 represents a new approach to language models by focusing on being small yet powerful. This makes them useful for many applications while being friendly to the environment and budgets.
+Phi-3 represents a new approach to language models by focusing on being small yet powerful. This makes them useful for many applications while being friendly to the environment and budgets.
 
 
 ### 2. Key Features, Advantages, and Disadvantages of the Phi-3 Models
@@ -61,27 +61,35 @@ The Phi-3 models by Microsoft are small, efficient language models for natural l
 - Limited Capabilities: Not ideal for complex tasks, like asking a beginner artist for a masterpiece.
 - Data Efficiency: Smaller datasets can hinder their performance compared to larger models trained on vast data, like a student reading fewer books.
 
-In summary, Phi-3 models are small, efficient, and effective for many tasks but have limitations compared to larger models.
+Phi-3 models are small, efficient, and effective for many tasks but have limitations compared to larger models.
 
 ### 3. Tasks of Phi-3 Models in Natural Language Processing
 
 Phi-3 models are special computer programs that help us work with language in various ways. They are designed to perform several important tasks in a field called Natural Language Processing (NLP). Let’s break down these tasks:
 
-* Text Summarization: This task involves taking a long piece of writing, like an article or a book, and making it shorter while keeping the main ideas. Imagine you read a long story and then tell your friend the main points in just a few sentences. That’s what text summarization does! It helps people quickly understand the important parts without reading everything.
+* [Text Summarization:](https://en.wikipedia.org/wiki/Automatic_summarization) This task involves taking a long piece of writing, like an article or a book, and making it shorter while keeping the main ideas. Imagine you read a long story and then tell your friend the main points in just a few sentences. That’s what text summarization does! It helps people quickly understand the important parts without reading everything.
 
-* Question Answering: This task is about finding answers to questions based on a specific text. For example, if you read a paragraph about cats and someone asks, "What do cats eat?" the model looks at the text and gives a clear answer. It’s like having a smart friend who knows where to find the information you need!
+* [Question Answering:](https://en.wikipedia.org/wiki/Question_answering) This task is about finding answers to questions based on a specific text. For example, if you read a paragraph about cats and someone asks, "What do cats eat?" the model looks at the text and gives a clear answer. It’s like having a smart friend who knows where to find the information you need!
 
-* Text Classification: This means sorting or organizing text into different groups or categories. For instance, if you have a bunch of emails, the model can help you sort them into categories like "Work," "Personal," or "Spam." It’s similar to how you might organize your toys into different boxes based on their type.
+* [Text Classification:](https://en.wikipedia.org/wiki/Document_classification) This means sorting or organizing text into different groups or categories. For instance, if you have a bunch of emails, the model can help you sort them into categories like "Work," "Personal," or "Spam." It’s similar to how you might organize your toys into different boxes based on their type.
 
-* Machine Translation: This task involves changing text from one language to another. For example, if you have a sentence in English and you want it in Spanish, the model can do that for you. It’s like having a translator who helps you understand what someone is saying in a different language.
+* [Machine Translation:](https://en.wikipedia.org/wiki/Machine_translation) This task involves changing text from one language to another. For example, if you have a sentence in English and you want it in Spanish, the model can do that for you. It’s like having a translator who helps you understand what someone is saying in a different language.
 
-* Sentiment Analysis: This task is about figuring out the feelings or emotions expressed in a piece of text. For example, if someone writes, "I love this movie!" the model recognizes that this is a positive feeling. If someone says, "I hate waiting in line," it understands that this is a negative feeling. It’s like reading someone’s mood based on their words.
+* [Sentiment Analysis:](https://en.wikipedia.org/wiki/Sentiment_analysis) This task is about figuring out the feelings or emotions expressed in a piece of text. For example, if someone writes, "I love this movie!" the model recognizes that this is a positive feeling. If someone says, "I hate waiting in line," it understands that this is a negative feeling. It’s like reading someone’s mood based on their words.
 
-In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily tasks. 
+Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily tasks. 
 
 Microsoft's Phi-3 models are designed for practical uses like chatbots, language learning, and content creation, and they are efficient and accessible due to their smaller size and lower computing needs.
 
-### 4. Learning Resources on the Phi-3 Model
+### 4. Phi-3's Role in Code Development
+
+Phi-3 can assist in code development by generating documentation, searching for code snippets, reviewing code for issues, and translating bug reports into technical terms. It has a good understanding of natural language, which is useful for explaining code and suggesting improvements. However, it may not always produce accurate results. The model might struggle with specific programming knowledge and needs training on relevant data to enhance its effectiveness in coding tasks.
+
+#### Future of Language Models in Code Development
+
+Language models are expected to improve in coding tasks with specialized models, better integration into coding tools, and a deeper understanding of code, making them more useful in software development.
+
+### 5. Learning Resources on the Phi-3 Model
 
 While specific resources solely for the Phi-3 model may be limited, here are some valuable avenues for in-depth information:
 
@@ -97,12 +105,10 @@ While specific resources solely for the Phi-3 model may be limited, here are som
 - [**Phi-3 Model Hub:**](https://huggingface.co/collections/microsoft/phi-3-6626e15e9585a200d2d761e3) Check available Phi-3 models on the Hugging Face Model Hub, which often hosts popular models and provides information about their usage and performance.
 - [**Phi-3.5 mini-instruct**](https://huggingface.co/microsoft/Phi-3.5-mini-instruct). Model Card.
 
-
-
 ***
 
 
-### 5. Jupyter Notebook Example
+### 6. Jupyter Notebook Example
 
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Phi3%20-%20A%20coding%20assistant.ipynb) in Google Colab for this session. 
