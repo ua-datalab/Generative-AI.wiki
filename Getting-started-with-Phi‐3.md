@@ -5,6 +5,14 @@
 (Image credit: [Google Deepmind](https://unsplash.com/@googledeepmind). Unsplash.com)
 
 
+***
+
+> [!tip]
+> Please see [**this slide presentation**]()
+
+***
+
+
 ### 1. Introduction
 
 #### What are Language Models?
@@ -55,7 +63,6 @@ The Phi-3 models by Microsoft are small, efficient language models for natural l
 
 In summary, Phi-3 models are small, efficient, and effective for many tasks but have limitations compared to larger models.
 
-
 ### 3. Tasks of Phi-3 Models in Natural Language Processing
 
 Phi-3 models are special computer programs that help us work with language in various ways. They are designed to perform several important tasks in a field called Natural Language Processing (NLP). Let’s break down these tasks:
@@ -70,8 +77,9 @@ Phi-3 models are special computer programs that help us work with language in va
 
 * Sentiment Analysis: This task is about figuring out the feelings or emotions expressed in a piece of text. For example, if someone writes, "I love this movie!" the model recognizes that this is a positive feeling. If someone says, "I hate waiting in line," it understands that this is a negative feeling. It’s like reading someone’s mood based on their words.
 
-In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily lives!
+In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily tasks. 
 
+Microsoft's Phi-3 models are designed for practical uses like chatbots, language learning, and content creation, and they are efficient and accessible due to their smaller size and lower computing needs.
 
 
 ***
