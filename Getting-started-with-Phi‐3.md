@@ -1,5 +1,10 @@
 ## Phi-3: Small Language Models by Microsoft
 
+<img src="https://images.unsplash.com/photo-1717501219504-b9fe7c155773?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+(Image credit: [Google Deepmind](https://unsplash.com/@googledeepmind). Unsplash.com)
+
+
 ### 1. Introduction
 
 #### What are Language Models?
@@ -67,3 +72,17 @@ Phi-3 models are special computer programs that help us work with language in va
 
 In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily lives!
 
+
+
+***
+
+
+Created: 10/07/2024 (C. Lizárraga); 
+Last update: 10/10/2024 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2024.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
