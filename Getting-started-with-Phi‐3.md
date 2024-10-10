@@ -80,11 +80,12 @@ Phi-3 models are special computer programs that help us work with language in va
 In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily tasks. 
 
 Microsoft's Phi-3 models are designed for practical uses like chatbots, language learning, and content creation, and they are efficient and accessible due to their smaller size and lower computing needs.
-## Learning Resources on the Phi-3 Model
+
+### 4. Learning Resources on the Phi-3 Model
 
 While specific resources solely for the Phi-3 model may be limited, here are some valuable avenues for in-depth information:
 
-### 4. Learning Resources:
+### Microsoft: 
 
 - [**Microsoft Phi-3:**](https://azure.microsoft.com/en-us/products/phi/). Microsoft Phi-3 portal.
 - [**Microsoft Phi-3 Blog:**](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/discover-the-new-multi-lingual-high-quality-phi-3-5-slms/ba-p/4225280) Look for blog posts or papers discussing the Phi-3 series and its advancements.
