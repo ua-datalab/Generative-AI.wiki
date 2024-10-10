@@ -80,6 +80,31 @@ Phi-3 models are special computer programs that help us work with language in va
 In summary, Phi-3 models are powerful tools that help us understand and work with language in many useful ways. They can summarize texts, answer questions, classify information, translate languages, and analyze feelings, making them very helpful in our daily tasks. 
 
 Microsoft's Phi-3 models are designed for practical uses like chatbots, language learning, and content creation, and they are efficient and accessible due to their smaller size and lower computing needs.
+## Learning Resources on the Phi-3 Model
+
+While specific resources solely for the Phi-3 model may be limited, here are some valuable avenues for in-depth information:
+
+### 4. Learning Resources:
+
+- [**Microsoft Phi-3:**](https://azure.microsoft.com/en-us/products/phi/). Microsoft Phi-3 portal.
+- [**Microsoft Phi-3 Blog:**](https://techcommunity.microsoft.com/t5/ai-azure-ai-services-blog/discover-the-new-multi-lingual-high-quality-phi-3-5-slms/ba-p/4225280) Look for blog posts or papers discussing the Phi-3 series and its advancements.
+- [**Phi-3 Technical Report:**](https://arxiv.org/abs/2404.14219) A Highly Capable Language Model Locally on Your Phone. ArXiv. 
+- [**Phi-3 Cookbook:**](https://github.com/microsoft/Phi-3CookBook) Hands-On Examples with Microsoft's Phi-3 Models.
+
+### Hugging Face:
+
+- [**Phi-3 Model Hub:**](https://huggingface.co/collections/microsoft/phi-3-6626e15e9585a200d2d761e3) Check available Phi-3 models on the Hugging Face Model Hub, which often hosts popular models and provides information about their usage and performance.
+- [**Phi-3.5 mini-instruct**](https://huggingface.co/microsoft/Phi-3.5-mini-instruct). Model Card.
+
+
+
+***
+
+
+### 6.- Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Phi3%20-%20A%20coding%20assistant.ipynb) in Google Colab for this session. 
 
 
 ***
