@@ -102,7 +102,7 @@ While specific resources solely for the Phi-3 model may be limited, here are som
 ***
 
 
-### 6.- Jupyter Notebook Example
+### 5. Jupyter Notebook Example
 
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Phi3%20-%20A%20coding%20assistant.ipynb) in Google Colab for this session. 
