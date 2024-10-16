@@ -1,6 +1,8 @@
 ## Leveraging Google Gemini for Diverse LLM and NLP Tasks
 
+<img src="https://images.unsplash.com/photo-1717501219716-b93a67d2f7b2?q=80&w=1932&auto=format&fit=crop&ixlib=rb4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
 
+(Image credit: [Google DeepMind](https://unsplash.com/@googledeepmind), Unsplash.com)
 
 ***
 
@@ -54,3 +56,22 @@ print(response)
 ```
 
 ***
+
+### Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Gemini.ipynb) in Google Colab for this session. 
+
+
+***
+
+
+Created: 10/15/2024 (C. Lizárraga); 
+Last update: 10/17/2024 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute, University of Arizona, 2024.
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
