@@ -9,7 +9,7 @@
 ### Introduction to Google Gemini
 
 **Description:**
-[Google AI's Gemini](https://gemini.google.com/app) is a versatile [large language model (LLM)](https://en.wikipedia.org/wiki/Large_language_model) capable of handling a wide range of tasks—from creative writing to informative summarization. Trained on an extensive dataset of text and code, Gemini excels at understanding and responding to complex prompts and questions.
+[Google AI's Gemini](https://cloud.google.com/blog/products/ai-machine-learning/gemini-for-google-cloud-is-here) is a versatile [large language model (LLM)](https://en.wikipedia.org/wiki/Large_language_model) capable of handling a wide range of tasks—from creative writing to informative summarization. Trained on an extensive dataset of text and code, Gemini excels at understanding and responding to complex prompts and questions.
 
 **Development History:**
 Gemini's creation has been a collaborative effort among [Google AI](https://en.wikipedia.org/wiki/Google_AI) researchers from various fields. The model has evolved through multiple iterations, each building upon its predecessor's strengths.
