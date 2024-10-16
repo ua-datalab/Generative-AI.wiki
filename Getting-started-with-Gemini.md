@@ -15,7 +15,7 @@
 Gemini's creation has been a collaborative effort among [Google AI](https://en.wikipedia.org/wiki/Google_AI) researchers from various fields. The model has evolved through multiple iterations, each building upon its predecessor's strengths.
 
 **Model Sizes:**
-Gemini is available in various sizes, each with unique capabilities and computational needs. Larger models boast more parameters and can tackle more complex tasks but require greater resources.
+[Gemini is available in various sizes](https://huggingface.co/collections/google/gemma-2-release-667d6600fd5220e7b967f315), each with unique capabilities and computational needs. Larger models boast more parameters and can tackle more complex tasks but require greater resources.
 
 **Uses:**
 Gemini's applications are diverse, including:
