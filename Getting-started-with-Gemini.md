@@ -6,9 +6,6 @@
 
 ***
 
-
-***
-
 ### Introduction to Google Gemini
 
 **Description:**
@@ -58,8 +55,6 @@ Despite its power, Gemini has important limitations:
 > [!note]
 > 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Gemini.ipynb) in Google Colab for this session. 
 
-
-***
 
 ***
 
