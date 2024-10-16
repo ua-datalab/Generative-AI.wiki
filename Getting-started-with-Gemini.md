@@ -36,6 +36,31 @@ Despite its power, Gemini has important limitations:
 - **Bias:** Potential reflection of biases present in its training data.
 - **Computational demands:** Larger models can be resource-intensive to operate.
 
+### Learning Resources for Gemini
+
+**Official Google Resources:**
+
+- [**Google AI Blog:**](https://ai.google/discover/blogs/) Features articles and updates on Gemini and other Google AI projects.
+- [**Google AI for Developers:**](https://ai.google.dev/gemini-api/docs/models/gemini) Provides detailed information on using the Gemini API and integrating it into applications.
+
+**Research Papers and Preprints:**
+
+- [**Google AI Research:**](https://ai.google/discover/research/) Offers published papers and preprints on Gemini, including in-depth technical details about its architecture and training.
+
+**Hugging Face:**
+
+- [**Model Hub:**](https://huggingface.co/google) Hosts pre-trained Gemini models, including community-created and task-specific fine-tuned versions.
+
+***
+
+### Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Gemini.ipynb) in Google Colab for this session. 
+
+
+***
+
 ***
 
 ```
@@ -55,16 +80,9 @@ print(response)
 
 ```
 
-***
-
-### Jupyter Notebook Example
-
-> [!note]
-> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Gemini.ipynb) in Google Colab for this session. 
 
 
 ***
-
 
 Created: 10/15/2024 (C. Lizárraga); 
 Last update: 10/17/2024 (C. Lizárraga)
