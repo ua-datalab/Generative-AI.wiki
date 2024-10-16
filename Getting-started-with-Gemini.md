@@ -9,10 +9,10 @@
 ### Introduction to Google Gemini
 
 **Description:**
-Google AI's Gemini is a versatile large language model (LLM) capable of handling a wide range of tasks—from creative writing to informative summarization. Trained on an extensive dataset of text and code, Gemini excels at understanding and responding to complex prompts and questions.
+[Google AI's Gemini](https://gemini.google.com/app) is a versatile [large language model (LLM)](https://en.wikipedia.org/wiki/Large_language_model) capable of handling a wide range of tasks—from creative writing to informative summarization. Trained on an extensive dataset of text and code, Gemini excels at understanding and responding to complex prompts and questions.
 
 **Development History:**
-Gemini's creation has been a collaborative effort among Google AI researchers from various fields. The model has evolved through multiple iterations, each building upon its predecessor's strengths.
+Gemini's creation has been a collaborative effort among [Google AI](https://en.wikipedia.org/wiki/Google_AI) researchers from various fields. The model has evolved through multiple iterations, each building upon its predecessor's strengths.
 
 **Model Sizes:**
 Gemini is available in various sizes, each with unique capabilities and computational needs. Larger models boast more parameters and can tackle more complex tasks but require greater resources.
@@ -38,7 +38,7 @@ Despite its power, Gemini has important limitations:
 **Official Google Resources:**
 
 - [**Google AI Blog:**](https://ai.google/discover/blogs/) Features articles and updates on Gemini and other Google AI projects.
-- [**Google AI for Developers:**](https://ai.google.dev/gemini-api/docs/models/gemini) Provides detailed information on using the Gemini API and integrating it into applications.
+- [**Google AI for Developers:**](https://ai.google.dev/gemini-api/docs/models/gemini) Provides detailed information on using the [Gemini API](https://ai.google.dev/) and integrating it into applications.
 
 **Research Papers and Preprints:**
 
@@ -46,7 +46,7 @@ Despite its power, Gemini has important limitations:
 
 **Hugging Face:**
 
-- [**Model Hub:**](https://huggingface.co/google) Hosts pre-trained Gemini models, including community-created and task-specific fine-tuned versions.
+- [**Model Hub:**](https://huggingface.co/google) Hosts [pre-trained Gemini models](https://huggingface.co/models?sort=trending&search=google), including community-created and task-specific fine-tuned versions.
 
 ***
 
