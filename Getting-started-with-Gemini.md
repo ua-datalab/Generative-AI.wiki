@@ -41,6 +41,7 @@ Despite its power, Gemini has important limitations:
 
 - [**Google AI Blog:**](https://ai.google/discover/blogs/) Features articles and updates on Gemini and other Google AI projects.
 - [**Google AI for Developers:**](https://ai.google.dev/gemini-api/docs/models/gemini) Provides detailed information on using the [Gemini API](https://ai.google.dev/) and integrating it into applications.
+- [**Gemini models:**](https://deepmind.google/technologies/gemini/#:~:text=Gemini%20models%20can%20generate%20text%20and%20images%2C%20combined.,-Could%20Gemini%20show)
 
 **Research Papers and Preprints:**
 
