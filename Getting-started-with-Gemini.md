@@ -24,6 +24,8 @@ Gemini's applications are diverse, including:
 - **Question answering:** Delivering informative summaries and addressing complex queries.
 - **Translation:** Rendering text across different languages.
 - **Summarization:** Distilling lengthy documents into concise summaries.
+- **Recognize:** Can recognize objects and text in images.
+- **Understand:** Can understand and recognize images, enabling it to parse complex visuals, such as charts and figures.
 - **Code generation:** Creating code from natural language descriptions.
 
 **Limitations:**
