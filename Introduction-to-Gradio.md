@@ -6,7 +6,7 @@
 
 ***
 ### Introduction
-Gradio is a Python library that simplifies the creation of interactive demos for machine learning models. It's particularly valuable for those working with LLMs as it provides a straightforward way to visualize and interact with complex models. In this talk, we'll delve into the key features, advantages, and disadvantages of Gradio, along with practical examples to illustrate its usage.
+[Gradio](https://www.gradio.app/) is a Python library that simplifies the creation of interactive demos for machine learning models. It's particularly valuable for those working with LLMs as it provides a straightforward way to visualize and interact with complex models. In this talk, we'll dive into the key features, advantages, and disadvantages of Gradio, along with practical examples to illustrate its usage.
 
 ### Key Characteristics and Functionality
 
@@ -46,8 +46,6 @@ Gradio is a Python library that simplifies the creation of interactive demos for
 ***
 
 ### Code Example: A Simple LLM Text Generation Demo
-
-`Python`
 
 ```
 import gradio as gr
