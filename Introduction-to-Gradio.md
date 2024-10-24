@@ -33,8 +33,9 @@
 ### Learning Resources
 
 * [Official Gradio Documentation](https://www.gradio.app/docs)
-* [Gradio Tutorials](https://m.youtube.com/watch?v=RiCQzBluTxU)
+* [Gradio Documentation](https://www.gradio.app/docs)
 * [Gradio Community Forum](https://huggingface.co/Gradio-Community)
+* [Introduction to Gradio](https://huggingface.co/learn/nlp-course/en/chapter9/1)
 
 ***
 
