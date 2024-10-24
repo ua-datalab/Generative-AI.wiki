@@ -62,6 +62,12 @@ This code snippet demonstrates how to create a simple text generation demo using
 * [Gradio Tutorials](https://m.youtube.com/watch?v=RiCQzBluTxU)
 * [Gradio Community Forum](https://huggingface.co/Gradio-Community)
 
+### Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Intro_to_Gradio.ipynb) in Google Colab for this session. 
+
+
 ***
 
 Created: 10/23/2024 (C. Lizárraga); 
