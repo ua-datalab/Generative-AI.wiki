@@ -34,6 +34,7 @@
 
 * [Official Gradio Documentation](https://www.gradio.app/docs)
 * [Gradio Documentation](https://www.gradio.app/docs)
+* [Gradio Github](https://github.com/gradio-app/gradio)
 * [Gradio Community Forum](https://huggingface.co/Gradio-Community)
 * [Introduction to Gradio](https://huggingface.co/learn/nlp-course/en/chapter9/1)
 
