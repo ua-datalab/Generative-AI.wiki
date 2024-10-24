@@ -28,6 +28,23 @@ Gradio is a Python library that simplifies the creation of interactive demos for
 * Performance Overhead: In some cases, the overhead of creating and serving a web interface can impact performance.
 * Dependency on Browser: Gradio requires a web browser to run, limiting its accessibility in certain environments.
 
+
+
+### Learning Resources
+
+* [Official Gradio Documentation](https://www.gradio.app/docs)
+* [Gradio Tutorials](https://m.youtube.com/watch?v=RiCQzBluTxU)
+* [Gradio Community Forum](https://huggingface.co/Gradio-Community)
+
+***
+
+### Jupyter Notebook Example
+
+> [!note]
+> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Intro_to_Gradio.ipynb) in Google Colab for this session. 
+
+***
+
 ### Code Example: A Simple LLM Text Generation Demo
 
 `Python`
@@ -55,18 +72,6 @@ iface.launch()
 Use code [with caution.](https://github.com/faq#coding)
 
 This code snippet demonstrates how to create a simple text generation demo using Gradio and the Hugging Face Transformers library. The user can enter a prompt, and the model will generate a continuation of the text.
-
-### Learning Resources
-
-* [Official Gradio Documentation](https://www.gradio.app/docs)
-* [Gradio Tutorials](https://m.youtube.com/watch?v=RiCQzBluTxU)
-* [Gradio Community Forum](https://huggingface.co/Gradio-Community)
-
-### Jupyter Notebook Example
-
-> [!note]
-> 📔 Read and execute the next [Jupyter Notebook](https://github.com/ua-datalab/Generative-AI/blob/main/Notebooks/Intro_to_Gradio.ipynb) in Google Colab for this session. 
-
 
 ***
 
