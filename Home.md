@@ -139,7 +139,7 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 Created: 06/10/2024 (C. Lizárraga)
 
-Updated: 09/11/2024 (C. Lizárraga)
+Updated: 01/14/2025 (C. Lizárraga)
 
 [Data Lab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
