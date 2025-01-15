@@ -64,6 +64,10 @@ Here you will find a collection for learning resources on Generative AI, Large L
 
 ## Topics
 
+***
+
+### Fall 2024
+
 1. [Introduction to NLP with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/NLP-with-Hugging-Face-Transformers)
 2. [Computer Vision with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Computer-Vision-with-Hugging-Face-Transformers)
 3. [Multimodal LLM with Hugging Face Transformers](https://github.com/ua-datalab/Generative-AI/wiki/Multimodal-LLM-with-Hugging-Face-Transformers)
@@ -73,6 +77,19 @@ Here you will find a collection for learning resources on Generative AI, Large L
 7. [Getting started with Gemini/Gemma]()
 8. [Introduction to Gradio]()
 9. [Introduction to Retrieval Augmented Generation (RAG)]()
+
+***
+
+### Spring 2025
+
+10. [Scaling up Ollama: Local, CyVerse, HPC]()
+11. [Using AI Verde]()
+12. [Best practices of Prompt Engineering using AI Verde]()
+13. [Quick RAG application using AI Verde]()
+14. [Multimodal Q&A + OCR in AI Verde]()
+15. [SQL specialized query code generation]()
+16. [Function calling with LLMs]()
+17. [Code generation assistants]()
 
 ***
 
